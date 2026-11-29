@@ -138,7 +138,7 @@ a protected category.** Source: [`rules/dba_thikijehi_rules.json`](rules/dba_thi
 
 | Dotted | ޘ | ޛ | ޟ | ޡ | ޥ | ޜ |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|
-| **Write** | ސ | ޒ | ޒ | ޒ | ވ | ޒ |
+| **Write** | ސ | ޒ | ޒ | ޒ | ވ | ޝ (ޒ in ޓެލެވިޒަން) |
 
 **Reduce in ordinary words** (rule 9: Radheef prefers the plain form)
 
@@ -186,6 +186,7 @@ names its section of the book. Source: [guide §3](guides/orthography.md#3-word-
 
 | Rule id | Section | Rule | ✅ Correct | ❌ Wrong |
 |---|---|---|---|---|
+| `5sh_number_joined` | §5(ށ) | Each number word is written apart | ފަސް ސަތޭކަ, ދެ ހާސް | ފަސްސަތޭކަ, ދެހާސް |
 | `5n_ordinal_split` | §5(ނ) | ވަނަ is joined to the number before it | 2021ވަނަ | 2021 ވަނަ |
 | `6sh_particle_joined` | §6(ށ) | These particles stand apart: ވެސް, ނަމަވެސް, ނަމަ, ފަދަ, ޓަކައި, ފިޔަވައި, މެނުވީ, ކަހަލަ, ނުވަތަ, އެކަމަކު, and އެކު after -އާ / -އާއި | އަހަރު ވެސް, ވާ ނަމަ, ކަމާ އެކު | އަހަރުވެސް, ވާނަމަ, ކަމާއެކު |
 | `6n_particle_split` | §6(ނ),(ރ) | Plural and question particles are joined: ތައް, ތަކެއް, ތަކުގެ, ތަކަށް, ތަކުން, ހެއްޔެވެ, ތޯ | ދޮރުތައް | ދޮރު ތައް |
@@ -221,6 +222,10 @@ always in the gate.
 | `gr_plural_uncountable` | Abstract -ތެރިކަން nouns and mass nouns such as ލޯބި, ޝުކުރު, ހޫނު, ހިލޭ, ކޮލިޓީ take no plural | ބޭނުންތެރިކަންތައް<br>ލޯބިތައް | ބޭނުންތެރިކަން<br>ލޯބި |
 | `gr_sentence_initial_nama` | "However" at the start of a sentence is ނަމަވެސް. Bare ނަމަ means "if" | ނަމަ، … | ނަމަވެސް، … |
 | `gr_nama_after_finite` | ނަމަ never follows the sentence-final -އެވެ form | ހުރެއެވެ ނަމަ | ހުރި ނަމަ |
+
+Levels of respect (ދަރަޖަ) are data, not a check: [`rules/dharaja.json`](rules/dharaja.json) lists the
+DBA grammar's verbs in ordinary, respectful and most respectful forms (ބުނުން / ބުނުއްވުން / ވިދާޅުވުން),
+explained in [grammar guide §6](guides/grammar.md#6-usage-rules-from-the-academys-grammar-books).
 
 <details>
 <summary>How <code>gr_exist_agreement</code> depends on number: a sample of the table</summary>
@@ -323,9 +328,12 @@ larger scales.
 
 | 100 | 200 | 300 | 1,000 | 2,000 | 10,000 |
 |:-:|:-:|:-:|:-:|:-:|:-:|
-| ސަތޭކަ | ދުވިސައްތަ | ތިން ސަތޭކަ | އެއްހާސް | ދެހާސް | ދިހައެއް ހާސް |
+| ސަތޭކަ | ދުވިސައްތަ | ތިން ސަތޭކަ | އެއް ހާސް | ދެ ހާސް | ދިހައެއް ހާސް |
 
 Scales: މިލިއަން, ބިލިއަން, ޓްރިލިއަން.
+
+Each number word is written apart (DBA word division 2024 §5(ށ)): ފަސް ސަތޭކަ, އެއް ހާސް,
+ދެ ހާސް. Radheef lists ފަސްސަތޭކަ joined; the 2024 rule wins. `dba_fix` splits the joined forms.
 
 </details>
 
@@ -376,6 +384,7 @@ audited on random corpus samples before it was allowed to change text. Source:
 |---|:-:|---|
 | §6(ށ) particle glued to the word before it | ✅ | 30/30, then 40/40; ނަމަ and comitative އެކު 40/40 each |
 | §5(ނ) ordinal written apart | ✅ | 30/30, then 40/40 |
+| §5(ށ) number words written as one (ދެހާސް) | ✅ | All 75 corpus forms it matches are number compounds; only a count word glued to a scale word |
 | §6(ނ) plural or question particle written apart | ✅ | about 29/30, then 40/40 |
 | §6(ނ) case suffix written apart | ✅ | Only when the joined form occurs at least 20 times in the corpus |
 | §7 spacing around stops and brackets, in Thaana only | ✅ | 25/25 |
@@ -527,6 +536,7 @@ cp -r dhivehi-rules/skills/dhivehi-rules .claude/skills/          # one project
 | [`rules/register_rules.json`](rules/register_rules.json) | Word choice for an audience | 14 patterns (12 rule ids), 3 contexts |
 | [`rules/protected_names.json`](rules/protected_names.json) | Personal names whose dotted spelling is kept | 390 |
 | [`rules/calendar.json`](rules/calendar.json) | Official month names, non-standard variants, weekdays, date formats | 12 Gregorian, 12 Hijri, 7 weekdays |
+| [`rules/dharaja.json`](rules/dharaja.json) | Levels of respect (ދަރަޖަ): verbs in ordinary, respectful and most respectful forms, from the DBA grammar book 4, with Radheef and corpus evidence for every form | 26 concepts |
 | [`rules/numbers.json`](rules/numbers.json) | Number words: standalone and pre-noun forms | 0–99 (100), plus tens, hundreds, thousands and scales |
 | [`rules/pronunciation.json`](rules/pronunciation.json) | How written text is read aloud for TTS. These are reading rules, not spelling rules | 20 atoll codes, 5 fixed substitutions, 3 respellings |
 | [`lexicon/radheef.jsonl`](lexicon/radheef.jsonl) | Radheef dictionary: headword, word class, senses | 38,778 |

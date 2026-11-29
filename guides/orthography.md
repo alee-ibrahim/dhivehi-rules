@@ -25,10 +25,15 @@ Where the corpus of real human writing (news, speeches, Majlis sittings;
 The 2024 rules minimise thikijehi. Write the plain letter unless the word falls in a
 protected category.
 
-**Always reduce** (rule 5, the substitution table): ޘ→ސ, ޛ→ޒ, ޟ→ޒ, ޡ→ޒ, ޥ→ވ, ޜ→ޒ. The
+**Always reduce** (rule 5, the substitution table): ޘ→ސ, ޛ→ޒ, ޟ→ޒ, ޡ→ޒ, ޥ→ވ, ޜ→ޝ. The
 book's own pairs: ހާދިސާ, ބަހުސް, ސާނަވީ, އިޒުނަ, މުއައްޒިނު, އިންޒާރު, ހާޒިރީ, މާޒީ, އުސްތާޒު,
-ނާޒިރު, ވަޒީފާ, މަޒުލޫމު, ވަލީދު, ވަހުމު, ވަޙީދު (a name, so its ޙ stays), ޓެލެވިޒަން, and
-ޑިވިޝަން, where ޜ becomes ޝ rather than ޒ (`rule_5_examples` in the JSON).
+ނާޒިރު, ވަޒީފާ, މަޒުލޫމު, ވަލީދު, ވަހުމު, ވަޙީދު (a name, so its ޙ stays), ޑިވިޝަން and
+ޓެލެވިޒަން (`rule_5_examples` in the JSON).
+
+The table gives ޜ two letters, "ޒ / ޝ" (book p. 10, rule 5). ޝ is the default, for the
+English "-sion"/"zh" sound: ޑިވިޝަން, ވިޝަން, ޓްރެޝަރީ. The one word the book writes with ޒ,
+ޓެލެވިޒަން, keeps ޒ (it is also the Radheef headword). Corpus: ޑިވިޝަން 1,553 against
+ޑިވިޒަން 106; ވިޝަން 686 against ވިޒަން 19; ޓެލެވިޒަން 471 against ޓެލެވިޝަން 65.
 
 **Reduce in ordinary words** (rule 9, Radheef prefers the plain form): ޙ→ހ, ޞ→ސ, ޠ→ތ,
 ޢ→އ, ޤ→ގ. Examples: ގައުމު not ޤައުމު, އުސޫލު not އުޞޫލު, އަސްލު not އަޞްލު,
@@ -100,7 +105,7 @@ of speech or the meaning:
 | §3(ހ) | apart | adjectives | |
 | §3(ނ) | joined | a word with its negative or its opposite | ވާނުވާ, އުޅޭނޫޅޭ, ފިނިހޫނު, ދޮންކަޅު |
 | §4 | joined | adverb endings މުން, ގެން, ފައި, ކޮށް | ރީތިކޮށް, ސަމާލުވެގެން |
-| §5(ހ), (ށ) | apart | a number and its noun; each number word | ފަސް ސަތޭކަ ރުފިޔާ, ނަވާރަ ހާސް ހަތް ސަތޭކަ |
+| §5(ހ), (ށ) | apart | a number and its noun; each number word (އެއް ހާސް, ދެ ހާސް; Radheef lists ފަސްސަތޭކަ joined, the 2024 rule writes it apart; single-word numbers such as ދުވިސައްތަ, ހާހާ, ފަސްދޮޅަސް stay whole) | ފަސް ސަތޭކަ ރުފިޔާ, ނަވާރަ ހާސް ހަތް ސަތޭކަ |
 | §6(ހ) | joined | attaching particles އަށް, އިން, އާ, އާއި, އެއް, އެވެ, އަކީ, އަކު, އީ | ގެއަށް, ކުޑަފަރީއަކީ |
 | §6(ށ) | apart | also އަދި, ދެން, އިރު, ހެން, ނޫން, ނޫނީ, ފަހެ, ދެންފަހެ, ދަންނައެ, މާތުރަ; but އެހެންނަމަވެސް and އަދިވެސް are one word | ދިޔަ އިރު, ދޫނި ހެން |
 | §6(ނ) | joined | plurals with ތައް, މެން, ފަހަރު | ދޯނިފަހަރު, މަންމަމެން |
@@ -129,6 +134,7 @@ random samples from the corpus before being allowed to correct text automaticall
 |---|---|
 | §6(ށ) non-attaching particle glued | 30/30, then 40/40; ނަމަ 40/40 and comitative އެކު 40/40 on random corpus forms |
 | §5(ނ) split ordinal | 30/30, then 40/40 |
+| §5(ށ) number words written as one: only a count word glued to ސަތޭކަ, ހާސް, ލައްކަ, މިލިއަން or ބިލިއަން (ދެހާސް → ދެ ހާސް, ދެހާސްވަނަ → ދެ ހާސްވަނަ); single-word numbers (ދުވިސައްތަ, ހާހާ, ފަސްދޮޅަސް) are left whole | 75/75: every corpus form it matches (count >= 5) is a number compound |
 | §6(ނ) particle split (with މެން excluded, since it is also English "men") | about 29/30, then 40/40 |
 | §6(ނ) case suffix apart, only when the joined form occurs at least 20 times in the corpus and the word before is not a determiner or adjective | |
 | §7 stop and bracket spacing, Thaana only | 25/25 |

@@ -299,7 +299,9 @@
         "ފަންސާސް ހަތް ހާސް ނުވަ ސަތޭކަ ސާޅީސް ޑޮލަރު",
         "ނަވާރަ ހާސް ހަތް ސަތޭކަ ސަތުވަންނަ ރުފިޔާ ހައްޓި ލާރި",
         "ހާހާ ނުވަ ސަތޭކަ އެކާހައްޓިވަނަ އަހަރު"
-      ]
+      ],
+      "_radheef": "Radheef lists ފަސްސަތޭކަ as one word; this 2024 rule writes it ފަސް ސަތޭކަ. Single-word numbers (ދުވިސައްތަ, ހާހާ, ފަސްދޮޅަސް) are not split.",
+      "checker": "5sh_number_joined (auto-fixed): a count word glued to ސަތޭކަ, ހާސް, ލައްކަ, މިލިއަން or ބިލިއަން"
     },
     {
       "id": "5n",
