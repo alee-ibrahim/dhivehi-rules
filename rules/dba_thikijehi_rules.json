@@ -127,5 +127,103 @@
       "ނާޤާބިލު",
       "ޠ"
     ]
+  },
+  "rule_5_examples": {
+    "_rule": "Rule 5: a sound foreign to Dhivehi is not brought into a Dhivehi word; it is written with the nearest Dhivehi sound. The book's own pairs, exactly as it gives them. Two of them do not follow the plain fold of reduce_to_plain: ޥަޙީދު keeps its ޙ (a personal name), and ޜ becomes ޝ in ޑިވިޝަން but ޒ in ޓެލެވިޒަން.",
+    "pairs": [
+      {
+        "dotted": "ޙާދިޘާ",
+        "plain": "ހާދިސާ"
+      },
+      {
+        "dotted": "ބަޙުޘް",
+        "plain": "ބަހުސް"
+      },
+      {
+        "dotted": "ޘާނަވީ",
+        "plain": "ސާނަވީ"
+      },
+      {
+        "dotted": "އިޛުނަ",
+        "plain": "އިޒުނަ"
+      },
+      {
+        "dotted": "މުއައްޛިން",
+        "plain": "މުއައްޒިނު"
+      },
+      {
+        "dotted": "އިންޛާރު",
+        "plain": "އިންޒާރު"
+      },
+      {
+        "dotted": "ޙާޟިރީ",
+        "plain": "ހާޒިރީ"
+      },
+      {
+        "dotted": "މާޟީ",
+        "plain": "މާޒީ"
+      },
+      {
+        "dotted": "އުސްތާޛު",
+        "plain": "އުސްތާޒު"
+      },
+      {
+        "dotted": "ނާޡިރު",
+        "plain": "ނާޒިރު"
+      },
+      {
+        "dotted": "ޥަޡީފާ",
+        "plain": "ވަޒީފާ"
+      },
+      {
+        "dotted": "މަޡުލޫމް",
+        "plain": "މަޒުލޫމު"
+      },
+      {
+        "dotted": "ޥަލީދު",
+        "plain": "ވަލީދު"
+      },
+      {
+        "dotted": "ޥަހުމް",
+        "plain": "ވަހުމު"
+      },
+      {
+        "dotted": "ޥަޙީދު",
+        "plain": "ވަޙީދު"
+      },
+      {
+        "dotted": "ޑިވިޜަން",
+        "plain": "ޑިވިޝަން"
+      },
+      {
+        "dotted": "ޓެލެވިޜަން",
+        "plain": "ޓެލެވިޒަން"
+      }
+    ]
+  },
+  "rule_7_dotted_permitted": {
+    "_rule": "Rule 7: writing a fully naturalised word with plain letters is the correct and preferred form, and Radheef may list it so; a writer who chooses to dot it still has the right to. So a dotted spelling of such a word is a style choice, not an error (which is why the checker reports thikijehi as warnings)."
+  },
+  "rule_8_no_extra_dots": {
+    "_rule": "Rule 8: do not dot a letter that takes no dots. ވަސީލަތް (a Radheef word, 'means, instrument') is never written ވަޞީލަތް; ވަޞީލަތް, from Arabic ޥަޞަލަ 'to reach', is a different word and keeps its dots.",
+    "examples": [
+      "ވަސީލަތް",
+      "ވަޞީލަތް"
+    ]
+  },
+  "rule_11_sukun_as_ubufili": {
+    "_rule": "Rule 11 (given as further information, not as a dotting rule): where an Arabic word has a sukun on ޢ, ޣ or އ (hamza), or a foreign word ends in an alif-sukun or thaa-sukun sound, Thaana writes ު (ubufili) on that letter instead of a sukun, because a Dhivehi sukun there would be read differently.",
+    "examples": [
+      "މުއުމިނު",
+      "ނޯތު",
+      "ހާބަރު",
+      "މަޣުފިރަތު",
+      "މަޢުރިފާ",
+      "ހެލްތު",
+      "އެލިޒަބަތު"
+    ]
+  },
+  "letter_history": {
+    "_rule": "The dotted letters, when they came in and what they stand for. ޕ is the oldest. ޙ ޚ ޢ ޣ ޛ ޘ ޤ ޝ ޞ ޟ ޠ ޡ were announced by the Ministry of Education on 16 March 1957 (13 Shaaban 1376) for Arabic sounds. ޜ and ޥ were added with the Latin rules of 23 May 1977; the book notes that ޥ is not seen in use and ޜ is rarely used. Their romanisation is in dhivehi_rules/thaana_latin.py."
   }
 }
