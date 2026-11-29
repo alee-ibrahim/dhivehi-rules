@@ -105,6 +105,29 @@ _RE = {
 }
 
 
+# §5(ށ) a number in words has each number word apart: ފަސް ސަތޭކަ, އެއް ހާސް, ދެ ހާސް.
+# A token is split only when it is a count word glued to a scale word, nothing
+# else (ދެހާސް, ނަވާރަސަތޭކަ, އެއްލައްކަ, ސަތޭކަހާސް, ordinal ދެހާސްވަނަ). Single-word
+# numbers stay whole: ދުވިސައްތަ, ހާހާ, ފަސްދޮޅަސް, ހަތްދިހަ.
+_COUNT_WORDS = ("އެއް", "ދެ", "ތިން", "ހަތަރު", "ފަސް", "ހަ", "ހަތް", "އަށް", "ނުވަ", "ދިހަ",
+                "ދިހައެއް", "އެގާރަ", "ބާރަ", "ތޭރަ", "ސާދަ", "ފަނަރަ", "ސޯޅަ", "ސަތާރަ", "އަށާރަ",
+                "ނަވާރަ", "ވިހި", "އެކާވީސް", "ބާވީސް", "ތޭވީސް", "ސައުވީސް", "ފަންސަވީސް",
+                "ސައްބީސް", "ހަތާވީސް", "އަށާވީސް", "ނަވާވީސް", "ތިރީސް", "ސާޅީސް", "ފަންސާސް",
+                "ފަސްދޮޅަސް", "ހަތްދިހަ", "ހައްދިހަ", "އައްޑިހަ", "އަށްޑިހަ", "ނުވަދިހަ", "ސަތޭކަ",
+                "ދުވިސައްތަ")
+_SCALE_WORDS = ("ސަތޭކަ", "ހާސް", "ލައްކަ", "މިލިއަން", "ބިލިއަން")
+_NUMBER_JOINED = re.compile(
+    "^({})({})(ވަނަ)?$".format("|".join(sorted(_COUNT_WORDS, key=len, reverse=True)),
+                               "|".join(_SCALE_WORDS)))
+
+
+def joined_number(tok: str) -> str | None:
+    """§5(ށ): ދެހާސް -> "ދެ ހާސް", ދެހާސްވަނަ -> "ދެ ހާސްވަނަ" (ވަނަ stays joined, §5(ނ));
+    None when the token is not a count word glued to a scale word."""
+    m = _NUMBER_JOINED.match(tok)
+    return f"{m.group(1)} {m.group(2)}{m.group(3) or ''}" if m else None
+
+
 def glued_particle(tok: str, p: str) -> str | None:
     """The word in front of §6(ށ) particle `p` when `tok` is the two written as one
     (ކުރާނަމަ -> ކުރާ), else None. އެކު counts only after the comitative
@@ -124,7 +147,10 @@ def radheef_words() -> frozenset[str]:
                      if w.strip()) if p.exists() else frozenset()
 
 
-_FOLD = str.maketrans({"ޘ": "ސ", "ޛ": "ޒ", "ޟ": "ޒ", "ޡ": "ޒ", "ޥ": "ވ", "ޜ": "ޒ",
+# Rule 5's table gives ޜ two plain letters, "ޒ / ޝ": ޑިވިޜަން = ޑިވިޝަން, ޓެލެވިޜަން =
+# ޓެލެވިޒަން. ޝ is the default (the English "-sion"/"zh" sound); the words the
+# book writes with ޒ keep ޒ, see fold().
+_FOLD = str.maketrans({"ޘ": "ސ", "ޛ": "ޒ", "ޟ": "ޒ", "ޡ": "ޒ", "ޥ": "ވ", "ޜ": "ޝ",
                        "ޙ": "ހ", "ޞ": "ސ", "ޠ": "ތ", "ޢ": "އ", "ޤ": "ގ"})
 
 
@@ -132,6 +158,26 @@ _FOLD = str.maketrans({"ޘ": "ސ", "ޛ": "ޒ", "ޟ": "ޒ", "ޡ": "ޒ", "ޥ": "ވ
 def thikijehi_rules() -> dict:
     return json.loads((ROOT / "rules" / "dba_thikijehi_rules.json")
                       .read_text(encoding="utf-8"))
+
+
+@lru_cache(maxsize=1)
+def _zhe_as_z() -> tuple[str, ...]:
+    """Stems in which the book writes ޜ as ޒ (ޓެލެވިޜ- -> ޓެލެވިޒ-), from rule_5_examples:
+    the dotted word up to and including its ޜ, wherever the plain form has ޒ there."""
+    out = []
+    for p in thikijehi_rules()["rule_5_examples"]["pairs"]:
+        d, plain = p["dotted"], p["plain"]
+        i = d.find("ޜ")
+        if i >= 0 and len(plain) > i and plain[i] == "ޒ":
+            out.append(d[: i + 1])
+    return tuple(out)
+
+
+def fold(word: str) -> str:
+    """The word with every rule-5/rule-9 dotted letter written plain."""
+    if "ޜ" in word and word.startswith(_zhe_as_z()):
+        word = word.replace("ޜ", "ޒ")
+    return word.translate(_FOLD)
 
 
 @lru_cache(maxsize=1)
@@ -147,8 +193,8 @@ def thikijehi_twins() -> dict[str, str]:
     rule 1 keeps the dots (ޢަމަލު "deed" is not އަމަލު "intoxication").
     """
     words, keep = radheef_words(), homographs()
-    return {w: w.translate(_FOLD) for w in words
-            if w not in keep and w.translate(_FOLD) != w and w.translate(_FOLD) in words}
+    return {w: fold(w) for w in words
+            if w not in keep and fold(w) != w and fold(w) in words}
 
 
 @lru_cache(maxsize=1)
@@ -207,7 +253,7 @@ def plain_preferred(word: str) -> str | None:
     """
     if word in homographs():
         return None
-    folded = word.translate(_FOLD)
+    folded = fold(word)
     if folded == word:
         return None
     if word in named_examples():
@@ -493,6 +539,10 @@ def check(text: str, context: str | None = None, grammar: bool | None = None) ->
     for t in toks:
         if not re.fullmatch(WORD, t):
             continue
+        # §5(ށ) number words written as one (ދެހާސް). Radheef lists ފަސްސަތޭކަ
+        # joined; the 2024 book writes every number word apart.
+        if joined_number(t):
+            hits.append(Hit("5sh_number_joined", t))
         # §6(ށ) a non-attaching particle glued to the word before it. A joined
         # form Radheef lists as one word (އެއްވެސް, ކޮންމެވެސް) is not an error.
         for p in NON_ATTACHING:

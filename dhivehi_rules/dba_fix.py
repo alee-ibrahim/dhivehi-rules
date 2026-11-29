@@ -9,6 +9,8 @@ detection held up in a random audit of real text:
     §6(ށ) a non-attaching particle glued on      އަބަދުވެސް    -> އަބަދު ވެސް   (30/30)
           (ނަމަ and comitative އެކު too)          ވާނަމަ, ކަމާއެކު -> ވާ ނަމަ, ކަމާ އެކު (40/40 each)
     §5(ނ) an ordinal split from its number       2021 ވަނަ    -> 2021ވަނަ     (30/30)
+    §5(ށ) number words written as one            ދެހާސް       -> ދެ ހާސް
+          (only a count word glued to ސަތޭކަ, ހާސް, ލައްކަ, މިލިއަން or ބިލިއަން)
     §6(ނ),(ރ) a plural/question particle apart    ލޯނު ތަކަށް  -> ލޯނުތަކަށް    (29/30)
     §6(ނ) a case suffix apart, joined form common  ގާނޫނު ގެ    -> ގާނޫނުގެ
     thikijehi, plain where possible               ޤާނޫނު        -> ގާނޫނު
@@ -42,8 +44,8 @@ ROOT = Path(__file__).resolve().parent.parent      # repo root: rules/, lexicon/
 if __package__ in (None, ""):                       # run as a plain script
     sys.path.insert(0, str(ROOT))
 from dhivehi_rules import thaana as T  # noqa: E402
-from dhivehi_rules.dba_rules import (_FOLD, _RE as _RE_RULES, _REDUCIBLE, JOIN_AFTER,  # noqa: E402
-                       NON_ATTACHING, NUMBER_WORDS, exception_words, glued_particle,
+from dhivehi_rules.dba_rules import (_RE as _RE_RULES, _REDUCIBLE, JOIN_AFTER, fold,  # noqa: E402
+                       NON_ATTACHING, NUMBER_WORDS, exception_words, glued_particle, joined_number,
                        plain_preferred, radheef_words, stems)
 
 TH = "ހ-޿"
@@ -144,14 +146,14 @@ def plain_form(word: str) -> str | None:
     """The plain spelling to write instead of this dotted word, or None to keep it."""
     if not (_REDUCIBLE & set(word)) or _protected(word):
         return None
-    folded = word.translate(_FOLD)
+    folded = fold(word)
     if any(plain_preferred(s) for s in stems(word)):
         return folded                                   # Radheef / the book say plain
     counts = corpus_counts()
     for s in stems(word):
         if not (_REDUCIBLE & set(s)) or _protected(s):
             continue
-        plain = counts.get(s.translate(_FOLD), 0)
+        plain = counts.get(fold(s), 0)
         if plain >= 50 and plain >= 0.25 * max(counts.get(s, 0), 1):
             return folded                               # people write it plain
     return None
@@ -189,6 +191,15 @@ def fix(text: str) -> tuple[str, list[tuple[str, str, str]]]:
     punct("7h_no_space_after_stop", _NO_SPACE_AFTER_STOP, lambda m: m.group(0) + " ")
     punct("7n_padded_bracket", _PAD_OPEN, lambda m: "(")
     punct("7n_padded_bracket", _PAD_CLOSE, lambda m: ")")
+
+    # §5(ށ) before the ordinal pass, so "ދެހާސް ވަނަ" ends as "ދެ ހާސްވަނަ".
+    def number(m):
+        new = joined_number(m.group(0))
+        if not new:
+            return m.group(0)
+        changes.append(("5sh_number_joined", m.group(0), new))
+        return new
+    text = _TOKEN.sub(number, text)
 
     def ordinal(m):
         changes.append(("5n_ordinal", m.group(0), m.group(1) + m.group(2)))

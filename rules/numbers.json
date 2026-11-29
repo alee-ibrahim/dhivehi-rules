@@ -1,6 +1,6 @@
 {
   "_source": "Dhivehi number words as spelled out for TTS. Every form was checked against the news corpus vocabulary (lexicon/corpus_vocab.tsv) rather than taken from memory.",
-  "_usage": "Two forms of each number. 'standalone' ends a phrase or follows tens (ތިރީސް އެކެއް, ސާޅީސް ފަހެއް). 'pre_noun' (attributive) comes before a noun, ވަނަ or ހާސް (ފަސް ވަނަ, ތިން ސަތޭކަ). Numbers 11-29 have a single form. Per DBA word division 2024 §5(ނ), ވަނަ after a number is written joined in text (2021ވަނަ); the TTS spoken form separates the words.",
+  "_usage": "Two forms of each number. 'standalone' ends a phrase or follows tens (ތިރީސް އެކެއް, ސާޅީސް ފަހެއް). 'pre_noun' (attributive) comes before a noun, ވަނަ or ހާސް (ފަސް ވަނަ, ތިން ސަތޭކަ). Numbers 11-29 have a single form. Per DBA word division 2024 §5(ށ), every number word is written apart (ފަސް ސަތޭކަ, އެއް ހާސް, ދެ ހާސް); per §5(ނ), ވަނަ after a number is written joined in text (2021ވަނަ, ދެ ހާސްވަނަ); the TTS spoken form separates the words.",
   "stand_alone_after": {
     "_note": "When spelling out numbers, a number followed by one of these takes the standalone form; any other Thaana word after it takes the pre-noun form.",
     "words": [
@@ -96,11 +96,11 @@
   },
   "thousands": {
     "word": "ހާސް",
-    "1000": "އެއްހާސް",
-    "2000": "ދެހާސް",
+    "1000": "އެއް ހާސް",
+    "2000": "ދެ ހާސް",
     "10000": "ދިހައެއް ހާސް",
     "15000": "ފަނަރަ ހާސް",
-    "_rule": "1000 and 2000 are single words (އެއްހާސް, ދެހާސް); 10 thousand is ދިހައެއް ހާސް (corpus 274); otherwise pre-noun count + ހާސް."
+    "_rule": "Pre-noun count + ހާސް, written apart: އެއް ހާސް, ދެ ހާސް, ފަނަރަ ހާސް; 10 thousand is ދިހައެއް ހާސް (corpus 274). DBA word division 2024 §5(ށ) writes each number word apart. The corpus mostly joins 1000 and 2000 (ދެހާސް 12,001, އެއްހާސް 1,007) and Radheef lists ފަސްސަތޭކަ as one word, but the 2024 rule wins; the checker flags the joined forms (5sh_number_joined) and dba_fix splits them."
   },
   "scales": {
     "1000000": "މިލިއަން",
@@ -124,16 +124,16 @@
       "pre_noun": "އަށް ސަތޭކަ ދެ"
     },
     "1338": {
-      "standalone": "އެއްހާސް ތިން ސަތޭކަ ތިރީސް އަށެއް",
-      "pre_noun": "އެއްހާސް ތިން ސަތޭކަ ތިރީސް އަށް"
+      "standalone": "އެއް ހާސް ތިން ސަތޭކަ ތިރީސް އަށެއް",
+      "pre_noun": "އެއް ހާސް ތިން ސަތޭކަ ތިރީސް އަށް"
     },
     "2008": {
-      "standalone": "ދެހާސް އަށެއް",
-      "pre_noun": "ދެހާސް އަށް"
+      "standalone": "ދެ ހާސް އަށެއް",
+      "pre_noun": "ދެ ހާސް އަށް"
     },
     "2024": {
-      "standalone": "ދެހާސް ސައުވީސް",
-      "pre_noun": "ދެހާސް ސައުވީސް"
+      "standalone": "ދެ ހާސް ސައުވީސް",
+      "pre_noun": "ދެ ހާސް ސައުވީސް"
     },
     "813000000": {
       "standalone": "އަށް ސަތޭކަ ތޭރަ މިލިއަން",

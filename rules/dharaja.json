@@ -1,0 +1,654 @@
+{
+  "_source": "ދިވެހިބަހުގެ ގަވާއިދު, book 4, chapter V ވާހަކަދެއްކުމުގެ އަދަބުތައް (manners of speech), pp. 185-188: the table of verbs in the three levels, pp. 186-187. Thaana edition (July 2004) of the grammar the President's Office published on 12 July 1977, https://dba.gov.mv/18486.",
+  "_about": "Dharaja (ދަރަޖަ), the levels of respect in Dhivehi speech. The book sorts the words of polite speech into three levels: އެންމެ މާތް ގޮތް (the most respectful way, the old language of the court, used of royalty and people of the highest rank), މާތް ގޮތް (the respectful way, used of people owed respect) and އާދައިގެ ގޮތް (the ordinary way). Each entry is one concept with its forms at each level, as verbal nouns.",
+  "_method": "The table is a low-resolution scan. Each cell was cropped, enlarged and read again with OCR in several preprocessings, and compared with the page by eye. A form is listed only if Radheef has it (with an honorific sense where it gives one) or the corpus has the verbal noun or its inflected forms at least 5 times; 'evidence' records both for every respectful and most respectful form (the ordinary forms are all Radheef headwords). Cells that could not be confirmed are left empty rather than guessed, and four of the book's 30 rows are left out altogether: row 14 (ދުފުން), row 16 (ފެންވެރުން), row 29 (ފޫހިވުން), row 30 (ބޮލު).",
+  "levels": {
+    "most_respectful": "އެންމެ މާތް ގޮތް",
+    "respectful": "މާތް ގޮތް",
+    "ordinary": "އާދައިގެ ގޮތް"
+  },
+  "sacred_note": "The book adds that some words are used only of Allah and the Prophet, above even the most respectful level (for Allah, for example, ވޮޑިގެންވުން), and are never used of anyone else.",
+  "entries": [
+    {
+      "gloss": "sit",
+      "ordinary": [
+        "އިށީނުން"
+      ],
+      "respectful": [
+        "އިށީންނެވުން"
+      ],
+      "most_respectful": [
+        "އިށީނދެވަޑައިގަތުން"
+      ],
+      "source": "p. 186, row 1",
+      "evidence": {
+        "އިށީނުން": {
+          "radheef": true
+        },
+        "އިށީންނެވުން": {
+          "corpus": 214,
+          "radheef": true,
+          "radheef_sense": "\"އިށީނުން\" މި ބަހުގެ މާތްގޮތް."
+        },
+        "އިށީނދެވަޑައިގަތުން": {
+          "corpus": 3811
+        }
+      }
+    },
+    {
+      "gloss": "become angry",
+      "ordinary": [
+        "ރުޅިއައުން"
+      ],
+      "respectful": [
+        "ރުޅިދުރުވުން"
+      ],
+      "most_respectful": [
+        "ކޯފާވުން"
+      ],
+      "source": "p. 186, row 2",
+      "evidence": {
+        "ރުޅިއައުން": {
+          "radheef": true
+        },
+        "ރުޅިދުރުވުން": {
+          "corpus": 17,
+          "radheef": true,
+          "radheef_sense": "ރުޅިއައުން މި ބަހުގެ މާތްގޮތް."
+        },
+        "ކޯފާވުން": {
+          "corpus": 131,
+          "radheef": true,
+          "radheef_sense": "ރުޅިއައުން މި ލަފުޒުގެ އެންމެ މާތް ގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "say",
+      "ordinary": [
+        "ބުނުން",
+        "ކިޔުން"
+      ],
+      "respectful": [
+        "ބުނުއްވުން",
+        "ކިޔުއްވުން"
+      ],
+      "most_respectful": [
+        "ވިދާޅުވުން"
+      ],
+      "source": "p. 186, row 3",
+      "evidence": {
+        "ބުނުން": {
+          "radheef": true
+        },
+        "ކިޔުން": {
+          "radheef": true
+        },
+        "ބުނުއްވުން": {
+          "corpus": 357,
+          "radheef": true,
+          "radheef_sense": "ބުނުން މި ބަހުގެ މާތްގޮތް."
+        },
+        "ކިޔުއްވުން": {
+          "corpus": 270
+        },
+        "ވިދާޅުވުން": {
+          "corpus": 589680,
+          "radheef": true,
+          "radheef_sense": "ބުނުން، މިބަހުގެ އެންމެ މާތްގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "die",
+      "ordinary": [
+        "މަރުވުން"
+      ],
+      "respectful": [
+        "ނިޔާވުން"
+      ],
+      "most_respectful": [
+        "އަވަހާރަވުން"
+      ],
+      "source": "p. 186, row 4",
+      "evidence": {
+        "މަރުވުން": {
+          "radheef": true
+        },
+        "ނިޔާވުން": {
+          "corpus": 3186,
+          "radheef": true,
+          "radheef_sense": "\"މަރުވުން\" މި ބަހުގެ މާތްގޮތް."
+        },
+        "އަވަހާރަވުން": {
+          "corpus": 2605,
+          "radheef": true,
+          "radheef_sense": "މަރުވުން މިބަސް އެންމެ މާތްކޮށް ބުނާގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "put on, wear",
+      "ordinary": [
+        "ލުން"
+      ],
+      "respectful": [
+        "ލެއްވުން"
+      ],
+      "most_respectful": [
+        "ތުރުކުރެއްވުން"
+      ],
+      "source": "p. 186, row 5",
+      "evidence": {
+        "ލުން": {
+          "radheef": true
+        },
+        "ލެއްވުން": {
+          "corpus": 11941,
+          "radheef": true
+        },
+        "ތުރުކުރެއްވުން": {
+          "corpus": 472,
+          "radheef": true,
+          "radheef_sense": "ލުން، މިބަހަށް އެންމެ މާތްކޮށް ބުނާގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "drink",
+      "ordinary": [
+        "ބުއިން"
+      ],
+      "respectful": [
+        "ބެއްލެވުން"
+      ],
+      "most_respectful": [],
+      "source": "p. 186, row 6",
+      "evidence": {
+        "ބުއިން": {
+          "radheef": true
+        },
+        "ބެއްލެވުން": {
+          "corpus": 3773,
+          "radheef": true,
+          "radheef_sense": "ބުއިން މި ބަސް މާތްކޮށް ބުނާގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "say, tell (to the person addressed)",
+      "ordinary": [
+        "ބުނުން"
+      ],
+      "respectful": [
+        "ނަންގަތުން"
+      ],
+      "most_respectful": [
+        "ދެންނެވުން"
+      ],
+      "source": "p. 186, row 7",
+      "note": "ދެންނެވުން is what the speaker says to a higher person; Radheef: the most respectful way of saying ބުނުން to the person addressed.",
+      "evidence": {
+        "ބުނުން": {
+          "radheef": true
+        },
+        "ނަންގަތުން": {
+          "corpus": 39,
+          "radheef": true,
+          "radheef_sense": "ބުނުން މިބަހުގެ މާތްގޮތް."
+        },
+        "ދެންނެވުން": {
+          "corpus": 22050,
+          "radheef": true,
+          "radheef_sense": "ރައްދުވާ ފަރާތަށް މުޚާތަބުކޮށް އެންމެ މާތް ބަހުން ވާހަކަދެއްކުމުގައި \"ބުނުން\" މި ބަސް ބޭނުންކުރާ ގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "cry",
+      "ordinary": [
+        "ރުއިން"
+      ],
+      "respectful": [],
+      "most_respectful": [
+        "ކީރިތިކުރެއްވުން"
+      ],
+      "source": "p. 186, row 8",
+      "note": "Radheef headword ކީރިތިފުޅުކުރެއްވުން, which it also gives as ކީރިތިކުރެއްވުން.",
+      "evidence": {
+        "ރުއިން": {
+          "radheef": true
+        },
+        "ކީރިތިކުރެއްވުން": {
+          "corpus": 64,
+          "radheef": true,
+          "radheef_sense": "އެންމެ މާތްބަހުން ރުއިމަށް ކިޔާގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "lie down",
+      "ordinary": [
+        "އޮށޯތުން"
+      ],
+      "respectful": [],
+      "most_respectful": [
+        "އޮށޯވެވަޑައިގަތުން"
+      ],
+      "source": "p. 186, row 9",
+      "evidence": {
+        "އޮށޯތުން": {
+          "radheef": true
+        },
+        "އޮށޯވެވަޑައިގަތުން": {
+          "corpus": 6
+        }
+      }
+    },
+    {
+      "gloss": "eat",
+      "ordinary": [
+        "ކެއުން"
+      ],
+      "respectful": [
+        "ކޭންބެއްލެވުން"
+      ],
+      "most_respectful": [
+        "ފަރިއްކުޅުއްވުން"
+      ],
+      "source": "p. 186, row 10",
+      "note": "Radheef spells the most respectful form ފަރީއްކުޅުވުން; the book and the corpus write ފަރިއްކުޅުއްވުން.",
+      "evidence": {
+        "ކެއުން": {
+          "radheef": true
+        },
+        "ކޭންބެއްލެވުން": {
+          "corpus": 5,
+          "radheef": true,
+          "radheef_sense": "މާތްކޮށް ވާހަކަދެއްކުމުގައި ކެއުން."
+        },
+        "ފަރިއްކުޅުއްވުން": {
+          "corpus": 83
+        }
+      }
+    },
+    {
+      "gloss": "sleep",
+      "ordinary": [
+        "ނިދުން"
+      ],
+      "respectful": [
+        "ނިދިކުރެއްވުން"
+      ],
+      "most_respectful": [],
+      "source": "p. 186, row 11",
+      "evidence": {
+        "ނިދުން": {
+          "radheef": true
+        },
+        "ނިދިކުރެއްވުން": {
+          "corpus": 14
+        }
+      }
+    },
+    {
+      "gloss": "laugh",
+      "ordinary": [
+        "ހުނުން"
+      ],
+      "respectful": [],
+      "most_respectful": [
+        "ހިނިފުޅުވެޑުވުން"
+      ],
+      "source": "p. 186, row 12",
+      "evidence": {
+        "ހުނުން": {
+          "radheef": true
+        },
+        "ހިނިފުޅުވެޑުވުން": {
+          "corpus": 71,
+          "radheef": true,
+          "radheef_sense": "ހުނުން. މި ބަހުގެ އެންމެ މާތްގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "flee, run away",
+      "ordinary": [
+        "ފިލުން"
+      ],
+      "respectful": [
+        "ފިއްލެވުން"
+      ],
+      "most_respectful": [],
+      "source": "p. 186, row 13",
+      "evidence": {
+        "ފިލުން": {
+          "radheef": true
+        },
+        "ފިއްލެވުން": {
+          "corpus": 1018,
+          "radheef": true,
+          "radheef_sense": "ފިލުން މި ބަހުގެ މާތްގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "go, come",
+      "ordinary": [
+        "ދިއުން",
+        "އައުން"
+      ],
+      "respectful": [
+        "ދުރުވުން"
+      ],
+      "most_respectful": [
+        "ވަޑައިގަތުން"
+      ],
+      "source": "p. 186, row 15",
+      "evidence": {
+        "ދިއުން": {
+          "radheef": true
+        },
+        "އައުން": {
+          "radheef": true
+        },
+        "ދުރުވުން": {
+          "corpus": 2313,
+          "radheef": true,
+          "radheef_sense": "އައުމަށާއި ދިއުމަށް މާތްކޮށް ބުނާ ގޮތް."
+        },
+        "ވަޑައިގަތުން": {
+          "corpus": 42133,
+          "radheef": true,
+          "radheef_sense": "އައުން އަދި ދިޔުން. މި ބަސްބަހުން އެންމެ މާތްކޮށް ކިޔާ ގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "climb, get on",
+      "ordinary": [
+        "އެރުން"
+      ],
+      "respectful": [
+        "އެރުއްވުން"
+      ],
+      "most_respectful": [
+        "އަރާވަޑައިގަތުން"
+      ],
+      "source": "p. 187, row 17",
+      "note": "Radheef lists the most respectful form as އަރައިވަޑައިގަތުން; the book writes އަރާވަޑައިގަތުން, which is also the more common form in the corpus.",
+      "evidence": {
+        "އެރުން": {
+          "radheef": true
+        },
+        "އެރުއްވުން": {
+          "corpus": 524
+        },
+        "އަރާވަޑައިގަތުން": {
+          "corpus": 361
+        }
+      }
+    },
+    {
+      "gloss": "marry",
+      "ordinary": [
+        "އިނުން"
+      ],
+      "respectful": [],
+      "most_respectful": [
+        "ކާވެނިބައްލަވައިގަތުން"
+      ],
+      "source": "p. 187, row 18",
+      "evidence": {
+        "އިނުން": {
+          "radheef": true
+        },
+        "ކާވެނިބައްލަވައިގަތުން": {
+          "corpus": 25
+        }
+      }
+    },
+    {
+      "gloss": "stand up",
+      "ordinary": [
+        "ތެދުވުން"
+      ],
+      "respectful": [
+        "ތެދުވެންނެވުން"
+      ],
+      "most_respectful": [
+        "ތެދުވެވަޑައިގަތުން"
+      ],
+      "source": "p. 187, row 19",
+      "evidence": {
+        "ތެދުވުން": {
+          "radheef": true
+        },
+        "ތެދުވެންނެވުން": {
+          "corpus": 5
+        },
+        "ތެދުވެވަޑައިގަތުން": {
+          "corpus": 496,
+          "radheef": true,
+          "radheef_sense": "ތެދުވުން. މިބަސް އެންމެ މާތްކޮށް ބުނާގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "enter",
+      "ordinary": [
+        "ވަނުން"
+      ],
+      "respectful": [
+        "ވެންނެވުން"
+      ],
+      "most_respectful": [
+        "ވަދެވަޑައިގަތުން"
+      ],
+      "source": "p. 187, row 20",
+      "evidence": {
+        "ވަނުން": {
+          "radheef": true
+        },
+        "ވެންނެވުން": {
+          "corpus": 272,
+          "radheef": true,
+          "radheef_sense": "ވަނުން، މިބަހުގެ މާތްގޮތް."
+        },
+        "ވަދެވަޑައިގަތުން": {
+          "corpus": 432
+        }
+      }
+    },
+    {
+      "gloss": "see",
+      "ordinary": [
+        "ފެނުން"
+      ],
+      "respectful": [
+        "ފެނިލެއްވުން"
+      ],
+      "most_respectful": [
+        "ފެނިވަޑައިގަތުން"
+      ],
+      "source": "p. 187, row 21",
+      "evidence": {
+        "ފެނުން": {
+          "radheef": true
+        },
+        "ފެނިލެއްވުން": {
+          "corpus": 48
+        },
+        "ފެނިވަޑައިގަތުން": {
+          "corpus": 7694
+        }
+      }
+    },
+    {
+      "gloss": "run",
+      "ordinary": [
+        "ދުވުން"
+      ],
+      "respectful": [
+        "ދުވެލެއްވުން"
+      ],
+      "most_respectful": [
+        "ދުވެވަޑައިގަތުން"
+      ],
+      "source": "p. 187, row 22",
+      "evidence": {
+        "ދުވުން": {
+          "radheef": true
+        },
+        "ދުވެލެއްވުން": {
+          "corpus": 0,
+          "radheef": true,
+          "radheef_sense": "ދުވުން މި ބަހުގެ މާތް ގޮތް."
+        },
+        "ދުވެވަޑައިގަތުން": {
+          "corpus": 15
+        }
+      }
+    },
+    {
+      "gloss": "go out, come out",
+      "ordinary": [
+        "ނުކުތުން"
+      ],
+      "respectful": [
+        "ނުކުންނެވުން"
+      ],
+      "most_respectful": [
+        "ނުކުމެވަޑައިގަތުން"
+      ],
+      "source": "p. 187, row 23",
+      "evidence": {
+        "ނުކުތުން": {
+          "radheef": true
+        },
+        "ނުކުންނެވުން": {
+          "corpus": 1443
+        },
+        "ނުކުމެވަޑައިގަތުން": {
+          "corpus": 1430
+        }
+      }
+    },
+    {
+      "gloss": "go first, lead",
+      "ordinary": [
+        "އިސްވުން"
+      ],
+      "respectful": [],
+      "most_respectful": [
+        "އިސްވެވަޑައިގަތުން"
+      ],
+      "source": "p. 187, row 24",
+      "evidence": {
+        "އިސްވުން": {
+          "radheef": true
+        },
+        "އިސްވެވަޑައިގަތުން": {
+          "corpus": 83
+        }
+      }
+    },
+    {
+      "gloss": "hear",
+      "ordinary": [
+        "އިވުން"
+      ],
+      "respectful": [
+        "އިވިލެއްވުން"
+      ],
+      "most_respectful": [
+        "އިވިވަޑައިގަތުން"
+      ],
+      "source": "p. 187, row 25",
+      "evidence": {
+        "އިވުން": {
+          "radheef": true
+        },
+        "އިވިލެއްވުން": {
+          "corpus": 0,
+          "radheef": true,
+          "radheef_sense": "އިވުން މި ބަސް މާތްކޮށް ބުނާގޮތް."
+        },
+        "އިވިވަޑައިގަތުން": {
+          "corpus": 171,
+          "radheef": true,
+          "radheef_sense": "އިވުން މި ބަހުގެ އެންމެ މާތްގޮތް."
+        }
+      }
+    },
+    {
+      "gloss": "consent, be pleased",
+      "ordinary": [
+        "ރުހުން"
+      ],
+      "respectful": [],
+      "most_respectful": [
+        "ރުހިވަޑައިގަތުން"
+      ],
+      "source": "p. 187, row 26",
+      "evidence": {
+        "ރުހުން": {
+          "radheef": true
+        },
+        "ރުހިވަޑައިގަތުން": {
+          "corpus": 59
+        }
+      }
+    },
+    {
+      "gloss": "wake up",
+      "ordinary": [
+        "ހޭލުން"
+      ],
+      "respectful": [
+        "ހޭލެއްވުން"
+      ],
+      "most_respectful": [
+        "ހޭފުޅުލެއްވުން"
+      ],
+      "source": "p. 187, row 27",
+      "evidence": {
+        "ހޭލުން": {
+          "radheef": true
+        },
+        "ހޭލެއްވުން": {
+          "corpus": 225,
+          "radheef": true
+        },
+        "ހޭފުޅުލެއްވުން": {
+          "corpus": 12
+        }
+      }
+    },
+    {
+      "gloss": "remember",
+      "ordinary": [
+        "ހަނދާންކުރުން"
+      ],
+      "respectful": [
+        "ހަނދުމަކުރެއްވުން"
+      ],
+      "most_respectful": [
+        "ހަނދުމަފުޅުކުރެއްވުން"
+      ],
+      "source": "p. 187, row 28",
+      "evidence": {
+        "ހަނދާންކުރުން": {
+          "radheef": true
+        },
+        "ހަނދުމަކުރެއްވުން": {
+          "corpus": 10
+        },
+        "ހަނދުމަފުޅުކުރެއްވުން": {
+          "corpus": 9
+        }
+      }
+    }
+  ]
+}

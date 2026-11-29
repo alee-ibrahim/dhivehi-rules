@@ -8,7 +8,8 @@
     "ޟ": "ޒ",
     "ޡ": "ޒ",
     "ޥ": "ވ",
-    "ޜ": "ޒ",
+    "ޜ": "ޝ",
+    "_zhe_note": "The table gives ޜ as \"ޒ / ޝ\" (book p. 10, rule 5): ޑިވިޜަން = ޑިވިޝަން, ޓެލެވިޜަން = ޓެލެވިޒަން. ޝ is the default; ޒ only in the words the book writes with ޒ (ޓެލެވިޒަން), listed in rule_5_examples.",
     "_also_reduce_in_general_use": {
       "_note": "Rule 9 (Radheef prefers plain) + examples across the doc. These have thikijehi only in the required categories or as homograph markers; otherwise plain.",
       "ޙ": "ހ",
@@ -129,7 +130,7 @@
     ]
   },
   "rule_5_examples": {
-    "_rule": "Rule 5: a sound foreign to Dhivehi is not brought into a Dhivehi word; it is written with the nearest Dhivehi sound. The book's own pairs, exactly as it gives them. Two of them do not follow the plain fold of reduce_to_plain: ޥަޙީދު keeps its ޙ (a personal name), and ޜ becomes ޝ in ޑިވިޝަން but ޒ in ޓެލެވިޒަން.",
+    "_rule": "Rule 5: a sound foreign to Dhivehi is not brought into a Dhivehi word; it is written with the nearest Dhivehi sound. The book's own pairs, exactly as it gives them. Two of them do not follow the plain fold of reduce_to_plain: ޥަޙީދު keeps its ޙ (a personal name), and ޜ becomes ޝ in ޑިވިޝަން (the default for ޜ) but ޒ in ޓެލެވިޒަން (kept as the book gives it; the checker reads these pairs for that).",
     "pairs": [
       {
         "dotted": "ޙާދިޘާ",

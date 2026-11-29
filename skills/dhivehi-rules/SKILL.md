@@ -46,16 +46,19 @@ latin = thaana_latin.romanise(fixed)      # official 1977 romanisation
 
 ## Rules to keep in mind while writing
 
-- **Dotted letters: plain by default.** ޘ→ސ, ޛ ޟ ޡ ޜ→ޒ, ޥ→ވ always. In ordinary words
+- **Dotted letters: plain by default.** ޘ→ސ, ޛ ޟ ޡ→ޒ, ޜ→ޝ (ޑިވިޝަން; but ޓެލެވިޒަން, as the book writes it), ޥ→ވ always. In ordinary words
   ޙ→ހ, ޞ→ސ, ޠ→ތ, ޢ→އ, ޤ→ގ (ގައުމު, އުސޫލު, ހަގީގަތް). Never drop ޚ ޣ ޝ (ޚަބަރު).
   Keep dots for homographs (ޢަމަލު deed vs އަމަލު), Hijri months, Arabic personal names
   and titles, and religious terms; write Allah with the ligature ﷲ.
-- **Word division (2024).** Ordinals join: 2021ވަނަ. These particles stand apart: ވެސް,
+- **Word division (2024).** Number words stand apart: ފަސް ސަތޭކަ, އެއް ހާސް, ދެ ހާސް (§5(ށ)).
+  Ordinals join: 2021ވަނަ, ދެ ހާސްވަނަ. These particles stand apart: ވެސް,
   ނަމަވެސް, ނަމަ, ފަދަ, ޓަކައި, ފިޔަވައި, މެނުވީ, ކަހަލަ, ނުވަތަ, އެކަމަކު, އެކު (ވާ ނަމަ, ކަމާ އެކު).
   Plural and question particles join: ދޮރުތައް. Compounds, echo words and verb endings join
   (މަސްހުނި, ތަނެއްދޮރެއް, ވޯޓުލުން); demonstratives stand apart (މި ފޮތް). No space before a
   full stop and one space after it. All sections: `rules/dba_word_division_rules.json`.
 - **Grammar.** Use the right existential verb: ސުވާލެއް **އޮތް** ނަމަ, not ހުރި.
+- **Levels of respect.** Use the respectful verb for the person addressed or spoken about
+  (ވިދާޅުވި, ވަޑައިގަތް; `rules/dharaja.json`), never for yourself.
   Honorific verbs are never used for yourself. No plural noun after a numeral.
 - **Register for an audience.** "You" is ތިޔަބޭފުޅުން, never ކަލޭ or ތިބާ. "I/we" is
   އަޅުގަނޑު / އަޅުގަނޑުމެން, not އަހަރެން. Ask politely: ގުޅުއްވާ.

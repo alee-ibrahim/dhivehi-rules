@@ -362,6 +362,30 @@ quotation marks are not needed.
 | ( ) brackets | extra information the sentence is complete without; item numbers in a list ((1), (2)); a number written in figures and then in words: 2.50 ރ. (ދެ ރުފިޔާ ފަންސާސް ލާރި), ދިހަ (10) ދުވަސް |
 | / slash | letters left out of an abbreviation (L/C, A/C); "and" or "or" between two words; rufiyaa and laari (10/75 ރ.); a fraction (3/7) |
 
+**Dharaja: levels of respect (ދަރަޖަ).** Book 4, chapter V (ވާހަކަދެއްކުމުގެ އަދަބުތައް,
+pp. 185-188) sorts the words of polite speech into three levels: **އެންމެ މާތް ގޮތް** (the most
+respectful, the old language of the court), **މާތް ގޮތް** (respectful) and **އާދައިގެ ގޮތް**
+(ordinary). The difference is mostly in the verbs. The book's table of verbs (pp. 186-187) is in
+[`rules/dharaja.json`](../rules/dharaja.json): 26 of its 30 rows, each form checked against
+Radheef and the corpus. Cells that could not be read with confidence are left empty. A sample:
+
+| Ordinary | Respectful | Most respectful | Meaning |
+|---|---|---|---|
+| ބުނުން | ބުނުއްވުން | ވިދާޅުވުން | say |
+| ބުނުން | ނަންގަތުން | ދެންނެވުން | say, tell (to the person addressed) |
+| ދިއުން، އައުން | ދުރުވުން | ވަޑައިގަތުން | go, come |
+| އިށީނުން | އިށީންނެވުން | އިށީނދެވަޑައިގަތުން | sit |
+| ކެއުން | ކޭންބެއްލެވުން | ފަރިއްކުޅުއްވުން | eat |
+| މަރުވުން | ނިޔާވުން | އަވަހާރަވުން | die |
+| ވަނުން | ވެންނެވުން | ވަދެވަޑައިގަތުން | enter |
+| ފެނުން | ފެނިލެއްވުން | ފެނިވަޑައިގަތުން | see |
+
+Many most-respectful verbs are the gerund of the plain verb with ވަޑައިގަތުން (ތެދުވެވަޑައިގަތުން,
+ނުކުމެވަޑައިގަތުން), and many respectful ones end in -ލެއްވުން or -ންނެވުން (ދުވެލެއްވުން,
+ނުކުންނެވުން). The levels are for the person spoken to or about; a speaker never uses them of
+themselves, which is what `gr_honorific_first_person` (section 2) checks. Some words are kept for
+Allah and the Prophet alone (for Allah, ވޮޑިގެންވުން) and are used of no one else.
+
 ## Rejected candidates (no rule: the evidence was too weak or went the other way)
 
 | Candidate | Evidence | Why rejected |
