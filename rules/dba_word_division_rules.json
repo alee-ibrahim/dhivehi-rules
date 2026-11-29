@@ -1,0 +1,658 @@
+{
+  "_source": "ލަފުޒު ވަކިކޮށް ލިޔުމުގެ ގަވާއިދު (rules for writing words apart), Dhivehi Bahuge Academy, ISBN 978-99915-69-60-4, 14 April 2024 (05 Shawwal 1445). Published at https://dba.gov.mv/20376 (post of 9 May 2024, category ބަހުގެ ގަވާއިދު). Supersedes the 2013 edition (ލަފުޒު ވަކިކުރުމުގެ ގަވާއިދު, https://dba.gov.mv/18342) where they differ.",
+  "_summary": "The general rule: a word of any part of speech except the particles (އަކުރު) is written apart from its neighbours. Joining happens where a following element changes the end of the word before it, or where two words have become one (compounds, echo words, reduplication). Every section of the book is listed below, with the book's own examples. Section ids follow the book (\"5n\" = §5(ނ)); the ones a machine checks are named in \"checker\".",
+  "_ids": "Section letters are romanised as in the rule ids of dhivehi_rules/dba_rules.py: ހ h, ށ sh, ނ n, ރ r, ބ b, ޅ lh, ކ k, އ a, ވ v, މ m, ފ f.",
+  "sections": [
+    {
+      "id": "1h",
+      "section": "§1(ހ)",
+      "part": "ނަން (nouns)",
+      "topic": "proper and common nouns (ޚާއްސަނަން, އާންމުނަން)",
+      "write": "apart",
+      "rule": "A proper or common noun is always written apart from the word before it.",
+      "examples": [
+        "ދިވެހިރާއްޖެ",
+        "މަޖީދިއްޔާ",
+        "ފަރުކޮޅުފުށި",
+        "މީދާ",
+        "ދޫނި",
+        "މަދިރި"
+      ]
+    },
+    {
+      "id": "1sh",
+      "section": "§1(ށ)",
+      "part": "ނަން (nouns)",
+      "topic": "compound nouns (އެކުވިނަން)",
+      "write": "joined",
+      "rule": "Two or more words that together name one thing are written as one word.",
+      "examples": [
+        "މަސްހުނި",
+        "މޭބިސްކުރަނޑި",
+        "ހުދުހިލަފާޖާރު",
+        "ފޭރުގަސް",
+        "ރީނދޫމަސް",
+        "ޑިންޑިންކޮވެލި",
+        "ކަށިމާ"
+      ]
+    },
+    {
+      "id": "1n",
+      "section": "§1(ނ)",
+      "part": "ނަން (nouns)",
+      "topic": "proper names of more than one word",
+      "write": "by the general rules",
+      "rule": "A name made of several words or a phrase is divided by the same rules as any sentence.",
+      "examples": [
+        "ކީރިތި ޤުރުއާނާ ބެހޭ ގައުމީ މަރުކަޒުގެ ރައީސް",
+        "ދިވެހިބަހާއި ތާރީޚަށް ޚިދުމަތްކުރާ ގައުމީ މަރުކަޒު",
+        "ރައީސުލްޖުމްހޫރިއްޔާގެ އޮފީސް",
+        "މިނިސްޓަރުގެ ނާއިބު",
+        "ބޮޑުތަކުރުފާނުގެ ހަނދާނީ މަރުކަޒު"
+      ]
+    },
+    {
+      "id": "1r",
+      "section": "§1(ރ)",
+      "part": "ނަން (nouns)",
+      "topic": "Arabic names of people and places",
+      "write": "as pronounced, never split inside an Arabic word",
+      "rule": "An Arabic name is written the way it is said, without breaking an Arabic word (with its article) in the middle.",
+      "examples": [
+        "ކުއްލިއްޔަތުއްދިރާސާތިލްއިސްލާމިއްޔާ",
+        "މަސްޖިދު މަލިކު ސަލްމާން",
+        "މަސްޖިދުއްސުލްޠާން ޙަސަން ޢިއްޒުއްދީން",
+        "އައްސުލްޠާނުލްޣާޒީ މުޙައްމަދު ތަކުރުފާނުލްއަޢުޡަމް",
+        "ޢަބްދުއްރަޙްމާނު ޙަސަން",
+        "މުޙައްމަދު އަރުޝަދު ޚާން",
+        "ޢަބްދުލްޖަލީލު އަޙްމަދު ޙަސަން"
+      ]
+    },
+    {
+      "id": "1b",
+      "section": "§1(ބ)",
+      "part": "ނަން (nouns)",
+      "topic": "abstract nouns (ސިފަނަން, ނަންއިތުރުގެނަން)",
+      "write": "apart",
+      "rule": "An abstract noun is written apart from the word before it, like any other noun.",
+      "examples": [
+        "މިނިވަންކަން",
+        "ހުނަރުވެރިކަން",
+        "ހަރުދަނާކަން",
+        "ވިސްނުންތެރިކަން"
+      ]
+    },
+    {
+      "id": "1lh",
+      "section": "§1(ޅ)",
+      "part": "ނަން (nouns)",
+      "topic": "demonstratives (އިޝާރާތުގެ ނަން: މި, އެ, ތިޔަ)",
+      "write": "apart",
+      "rule": "A demonstrative is written apart from the word before it and from the word after it. Exception: a word formed with one, such as the pronoun އެބައިމީހުން (އެ + ބައި + މީހުން), is one word.",
+      "examples": [
+        "ތިޔަ ޢާއިލާ",
+        "އެ ވާހަކަ",
+        "މި ފޮތް",
+        "މި އޮފީސް",
+        "އެ ތަކެތި",
+        "އެ ތަންތަން",
+        "އެ މަނިކުފާނު",
+        "މި އެކެޑަމީ",
+        "މި ފަދަ"
+      ],
+      "joined_examples": [
+        "އެބައިމީހުން"
+      ]
+    },
+    {
+      "id": "1k",
+      "section": "§1(ކ)",
+      "part": "ނަން (nouns)",
+      "topic": "nouns repeated for plurality",
+      "write": "joined",
+      "rule": "A noun repeated to make a plural is written as one word.",
+      "examples": [
+        "އަތޮޅުއަތޮޅު",
+        "ރަށްރަށް",
+        "ގަސްގަސް"
+      ],
+      "checker": "1k_reduplication_split (flag only)"
+    },
+    {
+      "id": "1a",
+      "section": "§1(އ)",
+      "part": "ނަން (nouns)",
+      "topic": "echo words (ހަމަބަސް)",
+      "write": "joined",
+      "rule": "A noun followed by a rhyming partner of the same shape, added to round it off, is written as one word with it.",
+      "examples": [
+        "ތަނެއްދޮރެއް",
+        "ލަކުޑިފަކުޑި",
+        "ހޭޑިފޭޑި",
+        "އާޖުފާޖު",
+        "ގޮތެއްފޮތެއް",
+        "އަޑެއްބަޑެއް"
+      ]
+    },
+    {
+      "id": "1v",
+      "section": "§1(ވ)",
+      "part": "ނަން (nouns)",
+      "topic": "verbal nouns (ކަމުގެނަން, މަސްދަރު)",
+      "write": "apart",
+      "rule": "A verbal noun is written apart from the word before it.",
+      "examples": [
+        "އޭނާގެ ލިޔުން",
+        "ހިނގުން ހަލުވި",
+        "ބުނި ބުނުން"
+      ]
+    },
+    {
+      "id": "2h",
+      "section": "§2(ހ)",
+      "part": "ކަން (verbs)",
+      "topic": "verbs in every tense",
+      "write": "apart",
+      "rule": "A verb, in whatever tense, is written apart from the word before it.",
+      "examples": [
+        "އޭނާ އެހެން ބުންޏެވެ.",
+        "ދެންމެއަކު އޭނާ ހިނގައްޖެކަމަށް ވެއެވެ.",
+        "މިހާރު އިރު އޮއްސެނީއެވެ.",
+        "ބައްޕަ މާދަމާ ރަށަށް އަންނާނެއެވެ."
+      ]
+    },
+    {
+      "id": "2sh",
+      "section": "§2(ށ)",
+      "part": "ކަން (verbs)",
+      "topic": "verb-forming endings (އުނިކަން: ވުން, ލުން, ކުރުން, ވެރުން)",
+      "write": "joined",
+      "rule": "An ending added to a word to make a verb is written joined to it, in every form of the verb. A negation inside the verb (ނު), or an indefinite އެއް followed by a negation, does not split it: the whole is still one word.",
+      "examples": [
+        "ފެންވެރުން",
+        "ފެންވަރާ",
+        "ފެންވަރައިފި",
+        "ވުޟޫކުރުން",
+        "ވުޟޫކުރާ",
+        "ވުޟޫކުރޭ",
+        "ޝަހީދުވުން",
+        "ޝަހީދުވި",
+        "ވޯޓުލުން",
+        "ވޯޓުލި"
+      ],
+      "negated_examples": [
+        "ފެންނުވެރުން",
+        "ފެންނުވެރިގެން",
+        "ނަމާދުނުކުރުން",
+        "ނަމާދުނުކޮށް",
+        "ވުޟޫނުކުރުން",
+        "ދުޢާނުކުރުން",
+        "ފެނެއްނުވަރައެވެ",
+        "ނަމާދެއްނުކުރެއެވެ",
+        "ވުޟޫއެއްނުކުރެއެވެ",
+        "ދުޢާއެއްނުކުރެއެވެ"
+      ]
+    },
+    {
+      "id": "2n",
+      "section": "§2(ނ)",
+      "part": "ކަން (verbs)",
+      "topic": "repeated verb forms used as adverbs",
+      "write": "joined",
+      "rule": "A verb form repeated to make an adverb is written as one word.",
+      "examples": [
+        "ކައިކައި",
+        "އިވިއިވި",
+        "ބުނެބުނެ",
+        "ރޮއިރޮއި"
+      ],
+      "checker": "1k_reduplication_split (flag only)"
+    },
+    {
+      "id": "3h",
+      "section": "§3(ހ)",
+      "part": "ނަންއިތުރު (adjectives)",
+      "topic": "the general rule",
+      "write": "apart",
+      "rule": "Every adjective in a sentence is written apart.",
+      "examples": [
+        "ރީތި، ނަލަ، ހިތްގައިމު ހަވީރެކެވެ.",
+        "ކުޅަދާނަ، މުރާލި، އަދި ހިތްހެޔޮ"
+      ]
+    },
+    {
+      "id": "3sh",
+      "section": "§3(ށ)",
+      "part": "ނަންއިތުރު (adjectives)",
+      "topic": "repeated adjectives",
+      "write": "joined",
+      "rule": "A repeated adjective is written as one word.",
+      "examples": [
+        "ރީތިރީތި",
+        "ކުޑަކުޑަ",
+        "ދޮންދޮން",
+        "ލޯބިލޯބި"
+      ],
+      "checker": "1k_reduplication_split (flag only)"
+    },
+    {
+      "id": "3n",
+      "section": "§3(ނ)",
+      "part": "ނަންއިތުރު (adjectives)",
+      "topic": "a word paired with its own negative, or with its opposite",
+      "write": "joined",
+      "rule": "A word joined with its negative form (ވާނުވާ), or with a word of opposite meaning (ފިނިހޫނު), is written as one word.",
+      "examples": [
+        "ވާނުވާ",
+        "އުޅޭނޫޅޭ",
+        "ހެދޭނެހެދޭ",
+        "ހިނގާނުހިނގާ",
+        "ދެވޭނުދެވޭ",
+        "އިރުހުޅަނގު",
+        "ފިނިހޫނު",
+        "ދޮންކަޅު",
+        "ކުދިބޮޑު"
+      ]
+    },
+    {
+      "id": "4",
+      "section": "§4",
+      "part": "ކަންއިތުރު (adverbs)",
+      "topic": "adverb endings (މުން, ގެން, ފައި, ކޮށް)",
+      "write": "joined",
+      "rule": "An ending that makes an adverb is joined to its word. An adverbial phrase is divided by the general rules.",
+      "examples": [
+        "ރީތިކޮށް",
+        "ލަސްލަހުން",
+        "ހިނގަމުން",
+        "ސަމާލުވެގެން",
+        "ދުވެފައި",
+        "ބަސްއަހައިގެން"
+      ]
+    },
+    {
+      "id": "5h",
+      "section": "§5(ހ)",
+      "part": "ވިޔައަކުރާއި ހިސާބު އަދަދު (numbers)",
+      "topic": "numbers stating a quantity",
+      "write": "apart",
+      "rule": "A number stating a quantity, in words or in digits, is written apart from the noun it counts.",
+      "examples": [
+        "ތޭރަ ކުދީން",
+        "ސަތޭކަ ރުފިޔާ",
+        "ސައްބީސް ކުދީން",
+        "ފަސް ސަތޭކަ ރުފިޔާ",
+        "13 ކުދީން",
+        "100 ރުފިޔާ",
+        "500 ރުފިޔާ"
+      ]
+    },
+    {
+      "id": "5sh",
+      "section": "§5(ށ)",
+      "part": "ވިޔައަކުރާއި ހިސާބު އަދަދު (numbers)",
+      "topic": "numbers written in words",
+      "write": "apart",
+      "rule": "A number written in words has each number word apart.",
+      "examples": [
+        "ދިހަ ލައްކަ ފަންސާސް ހަތް ހާސް އެއް ސަތޭކަ ފަންސާސް ނުވަ ރުފިޔާ",
+        "ފަންސާސް ހަތް ހާސް ނުވަ ސަތޭކަ ސާޅީސް ޑޮލަރު",
+        "ނަވާރަ ހާސް ހަތް ސަތޭކަ ސަތުވަންނަ ރުފިޔާ ހައްޓި ލާރި",
+        "ހާހާ ނުވަ ސަތޭކަ އެކާހައްޓިވަނަ އަހަރު"
+      ]
+    },
+    {
+      "id": "5n",
+      "section": "§5(ނ)",
+      "part": "ވިޔައަކުރާއި ހިސާބު އަދަދު (numbers)",
+      "topic": "ordinals (ވަނަ)",
+      "write": "joined",
+      "rule": "ވަނަ after a number is joined to it, whether the number is in words or digits.",
+      "examples": [
+        "ތިންވަނަ",
+        "ފަސްވަނަ",
+        "155ވަނަ",
+        "10ވަނަ"
+      ],
+      "checker": "5n_ordinal_split (auto-fixed)"
+    },
+    {
+      "id": "6h",
+      "section": "§6(ހ)",
+      "part": "އަކުރު (particles)",
+      "topic": "attaching particles (މެހޭ އަކުރު)",
+      "write": "joined",
+      "rule": "A particle that may change the end of the word before it is always joined to that word, whether or not the word changes.",
+      "particles": [
+        "އަށް",
+        "އިން",
+        "އާ",
+        "އާއި",
+        "އެއް",
+        "އެވެ",
+        "އަކީ",
+        "އަކު",
+        "އީ"
+      ],
+      "examples": [
+        "ގެއަށް",
+        "ފޮތަށް",
+        "ހަސީނާއަށް",
+        "މުޙައްމަދަށް",
+        "ގެއިން",
+        "ހެދުމުން",
+        "ގަވާއިދާ",
+        "މުޙައްމަދާ",
+        "ޢަލީއާއި",
+        "މަންމަޔާއި",
+        "މަޑިއެއް",
+        "މަށެއް",
+        "ޢަލީއެވެ",
+        "ކަނޑުމަހަކީ",
+        "ކުޑަފަރީއަކީ",
+        "މާވަށަކީ",
+        "ގެއަކު",
+        "މަހަކު",
+        "ގެއީ",
+        "ދުވަހީ",
+        "އެންމެންނީ"
+      ],
+      "checker": "6n_case_suffix (auto-fixed, narrow)"
+    },
+    {
+      "id": "6sh",
+      "section": "§6(ށ)",
+      "part": "އަކުރު (particles)",
+      "topic": "non-attaching particles (ނުމެހޭ އަކުރު)",
+      "write": "apart",
+      "rule": "A particle that never changes the word before it is always written apart. Two of the book's own examples are single words: އެހެންނަމަވެސް and އަދިވެސް.",
+      "particles": [
+        "ނަމަވެސް",
+        "ނަމަ",
+        "ވެސް",
+        "ފަދަ",
+        "އެކު",
+        "އެކަމަކު",
+        "ދެންފަހެ",
+        "ފަހެ",
+        "ކަހަލަ",
+        "ދަންނައެ",
+        "ޓަކައި",
+        "މާތުރަ",
+        "އަދި",
+        "އިރު",
+        "ދެން",
+        "ނުވަތަ",
+        "ނޫނީ",
+        "ނޫން",
+        "ހެން",
+        "ފިޔަވައި",
+        "މެނުވީ"
+      ],
+      "examples": [
+        "ބުނި ނަމަ",
+        "ސަބަބަކާ ހުރެ ވެސް",
+        "ކޮން ފަދަ",
+        "އޭނާއާ އެކު",
+        "ކަލެއަށް ފަހެ",
+        "ތިޔަ ކަހަލަ",
+        "ޤައުމަށް ޓަކައި",
+        "ދިޔަ އިރު",
+        "ދޫނި ހެން",
+        "ރީތިކަން ފިޔަވައި",
+        "ﷲ މެނުވީ"
+      ],
+      "joined_examples": [
+        "އެހެންނަމަވެސް",
+        "އަދިވެސް"
+      ],
+      "checker": "6sh_particle_joined (auto-fixed for ނަމަވެސް, ނަމަ, ވެސް, ފަދަ, ޓަކައި, ފިޔަވައި, މެނުވީ, ކަހަލަ, ނުވަތަ, އެކަމަކު; އެކު only after the comitative -އާ / -އާއި)"
+    },
+    {
+      "id": "6n",
+      "section": "§6(ނ)",
+      "part": "އަކުރު (particles)",
+      "topic": "plural particles (ތައް, މެން, ފަހަރު)",
+      "write": "joined",
+      "rule": "A particle that makes a plural is joined to its noun in every case.",
+      "examples": [
+        "މޭޒުތައް",
+        "ގަސްތައް",
+        "ކުދީންތައް",
+        "ބޯޓުފަހަރު",
+        "ދޯނިފަހަރު",
+        "އޮޑިފަހަރު",
+        "ދައްތަމެން",
+        "މަންމަމެން",
+        "ބައްޕަމެން"
+      ],
+      "checker": "6n_particle_split (auto-fixed for the ތައް forms; މެން and ފަހަރު are left alone: މެން is also English 'men' in titles, and ފަހަރު is also 'time(s)')"
+    },
+    {
+      "id": "6r",
+      "section": "§6(ރ)",
+      "part": "އަކުރު (particles)",
+      "topic": "question particles (ހޭ, ހެއްޔޭ, ތަ, ތޯ)",
+      "write": "joined",
+      "rule": "A question particle at the end of a sentence is joined to the word before it.",
+      "examples": [
+        "ކީކޭހޭ",
+        "އަންނާނެހެއްޔެވެ",
+        "ކިހިނެއްތަ",
+        "ކިހިނެއްތޯ"
+      ],
+      "checker": "6n_particle_split (ހެއްޔެވެ, ހެއްޔޭ, ތޯ)"
+    },
+    {
+      "id": "6b",
+      "section": "§6(ބ)",
+      "part": "އަކުރު (particles)",
+      "topic": "negation prefixes",
+      "write": "joined",
+      "rule": "A negation prefix is joined to the word it negates. Before a verb beginning with ހ or އ the prefix may take the vowel of that syllable (ނަހަދާނެ beside ނުހަދާނެ, ނޯންނާނެ beside ނުއޮންނާނެ).",
+      "particles": [
+        "ނަ",
+        "ނު",
+        "ނޮ",
+        "ނޯ",
+        "ނާ",
+        "ނޭ",
+        "ނީ",
+        "ބަދު",
+        "ބޭ",
+        "ލާ",
+        "އަ",
+        "ޣައިރު"
+      ],
+      "examples": [
+        "ނަހަދާނެ",
+        "ނުހަދާނެ",
+        "ނުދުވުން",
+        "ނުއޮންނާނެ",
+        "ނޯންނާނެ",
+        "ނިއިންނާނެ",
+        "ނީންނާނެ",
+        "ނުދޭ",
+        "ނާދޭ",
+        "ބަދުދުޢާ",
+        "ނުއެކަށޭނަ",
+        "ނޭކަށޭނަ",
+        "ނުކިއްސަރު",
+        "ބަދުނަސީބު",
+        "ނާތަހުޒީބު",
+        "ބޭއިންސާފު",
+        "ނާއިންސާފު",
+        "އަބާއްޖަވެރި",
+        "ލާއިންސާނީ",
+        "ނުލަފާ"
+      ],
+      "checker": "6b_negation_split (flag only, ނު and ބަދު)"
+    },
+    {
+      "id": "6lh",
+      "section": "§6(ޅ)",
+      "part": "އަކުރު (particles)",
+      "topic": "the genitive / possessive ގެ",
+      "write": "joined",
+      "rule": "The ގެ of belonging or possession is joined to the word before it.",
+      "examples": [
+        "ރަނުގެ ގަހަނާ",
+        "ހިތުގެ ވިންދު",
+        "އަހަރެންގެ މުދާ",
+        "ނީނާގެ ކާރު"
+      ],
+      "checker": "6n_case_suffix (auto-fixed, narrow)"
+    },
+    {
+      "id": "6k",
+      "section": "§6(ކ)",
+      "part": "އަކުރު (particles)",
+      "topic": "ކޮޅު and ފޮދު",
+      "write": "joined",
+      "rule": "ކޮޅު and ފޮދު, added to state an amount or to speak respectfully, are joined to the word before them.",
+      "examples": [
+        "ތެޔޮފޮދު",
+        "ހަނޑޫކޮޅު",
+        "މޭޒުކޮޅު",
+        "ސައިފޮދު"
+      ]
+    },
+    {
+      "id": "6a",
+      "section": "§6(އ)",
+      "part": "އަކުރު (particles)",
+      "topic": "ފުޅު",
+      "write": "joined",
+      "rule": "ފުޅު, for whatever purpose it is added, is joined to the word before it.",
+      "examples": [
+        "ފިކުރުފުޅު",
+        "މުޙައްމަދުފުޅު",
+        "ދަރިފުޅު"
+      ]
+    },
+    {
+      "id": "6v",
+      "section": "§6(ވ)",
+      "part": "އަކުރު (particles)",
+      "topic": "ގަނޑު",
+      "write": "joined",
+      "rule": "ގަނޑު, added for size or to belittle, is joined to the word before it.",
+      "examples": [
+        "ގަމީސްގަނޑު",
+        "މީހާގަނޑު",
+        "ވިލާގަނޑު",
+        "ލަކުޑިގަނޑު"
+      ]
+    },
+    {
+      "id": "6m",
+      "section": "§6(މ)",
+      "part": "އަކުރު (particles)",
+      "topic": "agreement and emphasis particles (ދޯ, އުތަ, ތާ, އިނގޭ)",
+      "write": "apart",
+      "rule": "A particle asking for agreement or adding emphasis is written apart from the word before it.",
+      "examples": [
+        "ބުނި ދޯ؟",
+        "ގޮސްދޭނަން އުތަ؟",
+        "ދާންވާނެ އިނގޭ!"
+      ]
+    },
+    {
+      "id": "6f",
+      "section": "§6(ފ)",
+      "part": "އަކުރު (particles)",
+      "topic": "the ending ކަން",
+      "write": "joined",
+      "rule": "ކަން added to a word, for any purpose, is joined to it; so is any attaching particle that follows it.",
+      "examples": [
+        "ރީތިކަން",
+        "މިނިވަންކަން",
+        "މީހެއްކަން",
+        "ހަސަނުކަން",
+        "ދިޔަކަން",
+        "ކައިފިކަން",
+        "މިނިވަންކަމެއް",
+        "ސާފުތާހިރުކަމެއް",
+        "ރީތިކަމަކީ",
+        "ހަސަނުކަމެއް",
+        "ދިޔަކަމެއް"
+      ]
+    },
+    {
+      "id": "7h",
+      "section": "§7(ހ)",
+      "part": "ނިޝާން (punctuation)",
+      "topic": "full stop",
+      "write": "no space before; a following quote mark or bracket also without a space; one space before the next word",
+      "examples": [
+        "މަދަރުސާއެކެވެ. (އެ ތާނގައި ...)",
+        "ބުންޏެވެ. ''އެބަ އަންނަމެވެ.''"
+      ],
+      "checker": "7h_space_before_stop, 7h_no_space_after_stop (auto-fixed)"
+    },
+    {
+      "id": "7sh",
+      "section": "§7(ށ)",
+      "part": "ނިޝާން (punctuation)",
+      "topic": "quotation marks",
+      "write": "no space between the marks and the quoted words, at either end",
+      "examples": [
+        "''އުޖާލާވި ރަންތަރި''",
+        "''އާނއެކެވެ.''"
+      ]
+    },
+    {
+      "id": "7n",
+      "section": "§7(ނ)",
+      "part": "ނިޝާން (punctuation)",
+      "topic": "brackets",
+      "write": "no space between the brackets and the words inside, at either end",
+      "examples": [
+        "(ދިހަ ރުފިޔާ)",
+        "(ދިހަ އަހަރެވެ.)"
+      ],
+      "checker": "7n_padded_bracket (auto-fixed)"
+    },
+    {
+      "id": "7r",
+      "section": "§7(ރ)",
+      "part": "ނިޝާން (punctuation)",
+      "topic": "a quotation inside brackets",
+      "write": "no space between the bracket and the quotation mark",
+      "examples": [
+        "(''އޭ އީމާންވެއްޖެ މީސްތަކުންނެވެ!'')"
+      ]
+    },
+    {
+      "id": "7b",
+      "section": "§7(ބ)",
+      "part": "ނިޝާން (punctuation)",
+      "topic": "slash",
+      "write": "no space on either side",
+      "examples": [
+        "ދުވަސް/މަސް/އަހަރު",
+        "ދިވެހި/އިނގިރޭސި"
+      ],
+      "checker": "7b_spaced_slash"
+    },
+    {
+      "id": "7lh",
+      "section": "§7(ޅ)",
+      "part": "ނިޝާން (punctuation)",
+      "topic": "abbreviations",
+      "write": "an attaching particle is joined to the abbreviation, a non-attaching one apart; a two-letter atoll or ward code has no stop between its letters",
+      "examples": [
+        "އދ.ގެ އާންމު މަޖިލީސް",
+        "އދ. ވެސް",
+        "އދ. މަހިބަދޫ",
+        "ލ. އަތޮޅު",
+        "ހދ. ހަނިމާދޫ",
+        "ގދ. ކާޑެއްދޫ",
+        "އއ.ގެ ރަށްރަށް",
+        "ގއ.އަށް",
+        "މއ. އިލޮށިފަތިގަސްދޮށުގެ"
+      ],
+      "checker": "7lh_dotted_atoll_code (flag only: ހ.ދ. for ހދ.)"
+    }
+  ]
+}

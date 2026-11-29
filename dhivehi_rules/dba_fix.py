@@ -7,6 +7,7 @@ without harm. `dhivehi_rules.dba_rules` detects; this corrects, and only for rul
 detection held up in a random audit of real text:
 
     §6(ށ) a non-attaching particle glued on      އަބަދުވެސް    -> އަބަދު ވެސް   (30/30)
+          (ނަމަ and comitative އެކު too)          ވާނަމަ, ކަމާއެކު -> ވާ ނަމަ, ކަމާ އެކު (40/40 each)
     §5(ނ) an ordinal split from its number       2021 ވަނަ    -> 2021ވަނަ     (30/30)
     §6(ނ),(ރ) a plural/question particle apart    ލޯނު ތަކަށް  -> ލޯނުތަކަށް    (29/30)
     §6(ނ) a case suffix apart, joined form common  ގާނޫނު ގެ    -> ގާނޫނުގެ
@@ -42,8 +43,8 @@ if __package__ in (None, ""):                       # run as a plain script
     sys.path.insert(0, str(ROOT))
 from dhivehi_rules import thaana as T  # noqa: E402
 from dhivehi_rules.dba_rules import (_FOLD, _RE as _RE_RULES, _REDUCIBLE, JOIN_AFTER,  # noqa: E402
-                       NON_ATTACHING, NUMBER_WORDS, exception_words, plain_preferred,
-                       radheef_words, stems)
+                       NON_ATTACHING, NUMBER_WORDS, exception_words, glued_particle,
+                       plain_preferred, radheef_words, stems)
 
 TH = "ހ-޿"
 TITLES = {"ރައީސް", "ޑރ.", "ޑރ", "އަލްފާޟިލް", "އަލްފާޟިލާ", "ވަޒީރު", "މެންބަރު", "މިނިސްޓަރު",
@@ -162,8 +163,8 @@ def _split_particle(tok: str) -> str:
     if tok in radheef_words():
         return tok
     for p in NON_ATTACHING:                              # longest first: ނަމަވެސް before ވެސް
-        stem = tok[: -len(p)]
-        if tok.endswith(p) and len(stem) >= 2 and tok != p:
+        stem = glued_particle(tok, p)
+        if stem:
             return f"{_split_particle(stem)} {p}"
     return tok
 

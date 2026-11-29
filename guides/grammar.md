@@ -276,6 +276,92 @@ Digits are not checked, because '2020 މެޗްތައް' is a year.
 - `gr_nama_after_finite` (error): ނަމަ never follows the sentence-final -އެވެ form. The corpus has 1
   such case, against 139,675 word + ނަމަ.
 
+## 6. Usage rules from the Academy's grammar books
+
+The sections above are mined from the corpus. This one is not: it records the usage rules the
+Academy's school grammar states, ދިވެހިބަހުގެ ގަވާއިދު 1-4 (the Thaana edition of the President's
+Office grammar of 12 July 1977, published July 2004; https://dba.gov.mv/18486). None of it is
+checked by a machine. It also gives the terms the word-division book (2024) uses.
+
+**Parts of speech.** The grammar divides Dhivehi words into eight parts:
+
+| Term | Part | Examples from the book |
+|---|---|---|
+| ނަން | noun | ޙުސައިން, ކަމަނަ, ބުޅާ, ފޮތް, މަގު |
+| ކަން | verb | ބުނެފި, ހިނގައްޖެ, ކަނީ, ދާނެ, އަންނާނެ |
+| ނަންއިތުރު | adjective | ރީތި, ހަރުދަނާ, ކުޑަ, ބޭނުންތެރި |
+| ކަންއިތުރު | adverb | މަޑުން, މީރުކޮށް, ބާރަށް, އަވަހަށް |
+| މަސްދަރު | verbal noun | އައުން, ކިޔުން, ނެށުން |
+| ނަންއިތުރުގެނަން | abstract noun from an adjective | ހޫނުކަން, އަލިކަން, ރީތިކަން |
+| އިތުރު | intensifier (qualifies an adjective or adverb) | ވަރަށް, ހާދަ, ނުހަނު, ނުލާހިކު |
+| އަކުރު | particle (no full meaning alone) | އަށް, އިން, އަދި, ގެ, ނަމަވެސް, އެވެ, ދެން, ހަމަ, ވީމާ, ފަދަ |
+
+Nouns are ޚާއްސަނަން (proper) or އާންމުނަން (common); pronouns are ބަދަލުނަން, in three persons
+(އަހަރެން, އަޅުގަނޑު / ކަލޭ, ތިޔަބޭފުޅުން / އޭނާ, އެބައިމީހުން); the demonstratives are
+މި (near the speaker), ތިޔަ (near the listener) and އެ (away from both).
+
+**ހުރުން, އިނުން, އޮތުން (to be, to be at).** The grammar sorts the existential verbs by the
+subject, which adds singular and animate cases to the corpus table in section 1:
+
+- **ހުރުން**: men; things that stand on their own (ފޮށި ހުރީ ގޮނޑިމަތީގައެވެ); the qualities of a
+  person (ވިސްނުންތެރިކަމާއި ހީވާގިކަން ހުރި މީހެކެވެ); and many things of one or several kinds taken
+  together (ފިހާރައިގައި ހުރި ފޮތިތައް).
+- **އިނުން**: women; living things other than people that have two legs or more than four (birds,
+  insects); a single fruit still on its tree; and "to be married to".
+- **އޮތުން**: things held up by something else, or lying down (ގޮދަޑި އޮތީ އެނދުގައެވެ); animals
+  that walk on four legs and creatures without legs (ގެރި, ހަރުފަ). A thing that stands upright on
+  something else is ހުރި; lying on its side or face down it is އޮތް.
+
+These are matched by three transitive verbs used when someone else does the placing:
+**ބެހެއްޓުން** (put, set up: the ހުރުން group), **ބޭންދުން** (seat, keep: the އިނުން group) and
+**ބޭއްވުން** (lay down, keep: the އޮތުން group, and four-legged animals: ގެރި ބަނދެފައި ބާއްވާށެވެ).
+
+**ކޮޅު, ފޮދު, ގަނޑު.** A small amount of something that is not a liquid takes ކޮޅު (ވެލިކޮޅެއް);
+a liquid takes ފޮދު (ކިރުފޮދެއް, ސައިފޮދެއް, ޖޫސްފޮދެއް). ގަނޑު marks something large
+(ގަސްގަނޑެއް, ވިލާގަނޑެއް) or belittles (ހެދުންގަނޑު). All three are
+written joined (word division §6(ކ), §6(ވ)).
+
+**Negation.** Nouns, adjectives, adverbs, abstract nouns and particles are negated with ނޫން after
+an indefinite (އާރިފެއް ނޫން, ކުޅިއެއް ނޫން, ބާރަކަށް ނޫން); a few adjectives and adverbs take ނު in front
+(ނުރައްކާތެރި, ނުގަވާއިދުން). Verbs and verbal nouns take ނު in front (ނުކިޔުން, ނުކިޔާ, ނުކިޔާނެ),
+or ނޫން after (ކިޔަނީއެއް ނޫން). In a compound verb the negation goes between the two parts
+(ފޯންކުރުން → ފޯންނުކުރުން, ވާހަކަދެއްކުން → ވާހަކަނުދެއްކުން), and with an indefinite the negation
+follows the އެއް (ދެރައެއްނުވޭ). Before a verb that starts with ހ or އ, ނު may take the vowel of
+the first syllable: ނަހަދާނެ, ނިހިތުން, ނެހެރުން, ނާންނާނެ, ނީންނާނެ, ނޫޅޭނެ, ނޭހުން, ނޯންނާނެ.
+Before any other letter it is always ނު (ނުނިދާނެ, ނުބަލާނެ, ނުކުޅޭނެ). The 2024 word-division
+book lists the same pairs (ނަހަދާނެ / ނުހަދާނެ, ނުއޮންނާނެ / ނޯންނާނެ) and joins every negation
+prefix to its word (§6(ބ)).
+
+**ޔ, not އ, where the y sound is heard.** Where a fili-bearing alif or ya comes in the middle or at
+the end of a word, write ޔ wherever the y sound is heard (ލިޔުން, ކިޔުން) and alif otherwise.
+Loanwords follow the same rule.
+
+**Loanwords inflect like Dhivehi words.** A loanword takes the same change of final vowel as a
+native word when a particle is joined: އޮފީހުން, އޮފީހަށް, އޮފީހާއި, އޮފީހެއް; މަގާމުން, މަގާމަށް,
+މަގާމެއް.
+
+**Reported speech.** Quoting someone's own words (ހަވާލާދީ ބުނުން) puts them inside quotation
+marks; reporting them in the writer's own words (ހަވާލާނުދީ ބުނުން) takes no quotation marks.
+In dialogue and question-and-answer layouts the speaker's name is followed by a colon, and
+quotation marks are not needed.
+
+**Punctuation.** The uses the grammar gives (spacing around the marks is in
+`orthography.md` §3):
+
+| Mark | Use |
+|---|---|
+| . full stop | the end of a sentence; a reader stops there |
+| ، comma | a short pause inside a sentence; after a word of address; between items |
+| ! exclamation mark | after a word or sentence of surprise, command, anger, joy, sorrow, blame or praise |
+| ؟ question mark | at the end of a question word or question sentence |
+| '' '' quotation marks | someone's own words; a word used in other than its literal sense |
+| - hyphen | a word broken at the end of a line (break it where it stays easy to read); two names joined as one (ދިވެހި-ބިދޭސީ ކާވެނި, އައްޑޫ-މާލެ މެޗު); foreign compounds written with one (އެޓޯނީ-ޖެނެރަލް) |
+| : colon | before a list or a set of examples; after a speaker's name in dialogue; after a side heading |
+| ؛ semicolon | between examples that are themselves several words long; rare in Dhivehi |
+| – dash | a range of times, dates, prices or ages (7.30 – 9.30, 20 – 40 ރ.); instead of brackets |
+| ( ) brackets | extra information the sentence is complete without; item numbers in a list ((1), (2)); a number written in figures and then in words: 2.50 ރ. (ދެ ރުފިޔާ ފަންސާސް ލާރި), ދިހަ (10) ދުވަސް |
+| / slash | letters left out of an abbreviation (L/C, A/C); "and" or "or" between two words; rufiyaa and laari (10/75 ރ.); a fraction (3/7) |
+
 ## Rejected candidates (no rule: the evidence was too weak or went the other way)
 
 | Candidate | Evidence | Why rejected |

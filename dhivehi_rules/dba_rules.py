@@ -65,7 +65,13 @@ NUMBER_WORDS = ("އެއް", "ދެ", "ތިން", "ހަތަރު", "ފަސް", "ހ�
                 "އަށާރަ", "ނަވާރަ", "ވިހި", "ތިރީސް", "ސާޅީސް", "ފަންސާސް", "ފަސްދޮޅަސް",
                 "ހައްދިހަ", "ހަތްދިހަ", "އަށްޑިހަ", "ނުވަދިހަ", "ސަތޭކަ", "ހާސް")
 # §6(ށ) particles that never attach -- always written apart from the word before.
-NON_ATTACHING = ("ނަމަވެސް", "ވެސް", "ފަދަ", "ޓަކައި", "ފިޔަވައި", "މެނުވީ", "ކަހަލަ")
+# Longest first: ނަމަވެސް before ނަމަ and ވެސް. The book lists more (އަދި, ދެން,
+# އިރު, ހެން, ނޫން, ނޫނީ, ފަހެ ...); those are left out because real words end
+# in them too (ޖެހެން, ގާނޫނީ, އެހެން). އެކު is checked only after the
+# comitative -އާ / -އާއި (ކަމާއެކު), see glued_particle().
+NON_ATTACHING = ("ނަމަވެސް", "ނަމަ", "ވެސް", "ފަދަ", "ޓަކައި", "ފިޔަވައި", "މެނުވީ", "ކަހަލަ",
+                 "ނުވަތަ", "އެކަމަކު", "އެކު")
+_COMITATIVE = ("ާ", "ާއި")
 # §6(ނ),(ރ) plural and question particles -- always joined to the word before.
 # "މެން" is left out: it is also English "men" in transliterated titles.
 JOIN_AFTER = ("ތައް", "ތަކެއް", "ތަކުގެ", "ތަކަށް", "ތަކުން", "ހެއްޔެވެ", "ހެއްޔޭ", "ތޯ")
@@ -93,7 +99,22 @@ _RE = {
         rf"(?:(?<![{TH}.])[{TH}]{{3,}}|(?<![{TH}])ޑރ)\.(?=[{TH}]{{2,}})(?![{TH}]*\.)"),
     "7n_padded_bracket": re.compile(r"\([ \t]+|[ \t]+\)"),
     "7b_spaced_slash": re.compile(rf"(?<=[{TH}])[ \t]+/|/[ \t]+(?=[{TH}])"),
+    # §7(ޅ) a two-letter atoll code has no stop between its letters: ހދ. ހަނިމާދޫ,
+    # not ހ.ދ. ހަނިމާދޫ.
+    "7lh_dotted_atoll_code": re.compile(rf"(?<![{TH}.])(?:ހ\.[އދ]|އ\.[އދ]|ގ\.[އދ])\.(?![{TH}])"),
 }
+
+
+def glued_particle(tok: str, p: str) -> str | None:
+    """The word in front of §6(ށ) particle `p` when `tok` is the two written as one
+    (ކުރާނަމަ -> ކުރާ), else None. އެކު counts only after the comitative
+    (ކަމާއެކު, ކަމާއިއެކު): other words ending in it are left alone."""
+    stem = tok[: -len(p)]
+    if not tok.endswith(p) or len(stem) < 2 or tok == p:
+        return None
+    if p == "އެކު" and not stem.endswith(_COMITATIVE):
+        return None
+    return stem
 
 
 @lru_cache(maxsize=1)
@@ -475,12 +496,9 @@ def check(text: str, context: str | None = None, grammar: bool | None = None) ->
         # §6(ށ) a non-attaching particle glued to the word before it. A joined
         # form Radheef lists as one word (އެއްވެސް, ކޮންމެވެސް) is not an error.
         for p in NON_ATTACHING:
-            stem = t[: -len(p)]
-            if t.endswith(p) and len(stem) >= 2 and t not in words and p != t:
-                if p == "ވެސް" and stem.endswith("ނަމަ"):
-                    continue                     # counted once, as ނަމަވެސް
+            if t not in words and glued_particle(t, p):
                 hits.append(Hit("6sh_particle_joined", t))
-                break
+                break                            # longest first: one hit per word
         # Thikijehi. Softer than word division, and never folded into its
         # counts: the Academy's own 2024 books still write ޤާނޫނު, ޚާއްޞަ, ޤައުމީ
         # dotted, so outside the words the thikijehi book names, "plain is
