@@ -187,7 +187,7 @@ names its section of the book. Source: [guide §3](guides/orthography.md#3-word-
 | Rule id | Section | Rule | ✅ Correct | ❌ Wrong |
 |---|---|---|---|---|
 | `5n_ordinal_split` | §5(ނ) | ވަނަ is joined to the number before it | 2021ވަނަ | 2021 ވަނަ |
-| `6sh_particle_joined` | §6(ށ) | These particles stand apart: ވެސް, ނަމަވެސް, ފަދަ, ޓަކައި, ފިޔަވައި, މެނުވީ, ކަހަލަ | އަހަރު ވެސް | އަހަރުވެސް |
+| `6sh_particle_joined` | §6(ށ) | These particles stand apart: ވެސް, ނަމަވެސް, ނަމަ, ފަދަ, ޓަކައި, ފިޔަވައި, މެނުވީ, ކަހަލަ, ނުވަތަ, އެކަމަކު, and އެކު after -އާ / -އާއި | އަހަރު ވެސް, ވާ ނަމަ, ކަމާ އެކު | އަހަރުވެސް, ވާނަމަ, ކަމާއެކު |
 | `6n_particle_split` | §6(ނ),(ރ) | Plural and question particles are joined: ތައް, ތަކެއް, ތަކުގެ, ތަކަށް, ތަކުން, ހެއްޔެވެ, ތޯ | ދޮރުތައް | ދޮރު ތައް |
 | `6n_case_suffix` | §6(ނ) | A case suffix is joined to its noun (fixer only) | ގާނޫނުގެ | — |
 | `6b_negation_split` | §6(ބ) | The negation prefixes ނު and ބަދު are joined | — | — |
@@ -196,6 +196,11 @@ names its section of the book. Source: [guide §3](guides/orthography.md#3-word-
 | `7h_no_space_after_stop` | §7(ހ) | One space after a full stop | | |
 | `7n_padded_bracket` | §7(ނ) | No space inside brackets | | |
 | `7b_spaced_slash` | §7(ބ) | No space around a slash between Thaana words | | |
+| `7lh_dotted_atoll_code` | §7(ޅ) | No stop between the letters of a two-letter atoll code | ހދ. ހަނިމާދޫ | ހ.ދ. ހަނިމާދޫ |
+
+Every other section of the book (compounds, echo words, verb endings, demonstratives, the
+full particle lists and more) is listed with its examples in
+[`rules/dba_word_division_rules.json`](rules/dba_word_division_rules.json) and the guide.
 
 Ambiguous forms are left alone on purpose. ގެ can be the genitive or "house", ކަން the
 "-ness" suffix or "matter", and އެއް the indefinite or the numeral "one". Abbreviations written
@@ -369,7 +374,7 @@ audited on random corpus samples before it was allowed to change text. Source:
 
 | Rule | `dba_fix` auto-fixes? | Audit / reason |
 |---|:-:|---|
-| §6(ށ) particle glued to the word before it | ✅ | 30/30, then 40/40 |
+| §6(ށ) particle glued to the word before it | ✅ | 30/30, then 40/40; ނަމަ and comitative އެކު 40/40 each |
 | §5(ނ) ordinal written apart | ✅ | 30/30, then 40/40 |
 | §6(ނ) plural or question particle written apart | ✅ | about 29/30, then 40/40 |
 | §6(ނ) case suffix written apart | ✅ | Only when the joined form occurs at least 20 times in the corpus |
@@ -377,6 +382,7 @@ audited on random corpus samples before it was allowed to change text. Source:
 | Thikijehi reduction, with evidence | ✅ | 50/50. Only when Radheef or the book has the plain form, or the plain form is in real use |
 | §1(ކ) reduplication | ❌ flag | about 19/30 in audit: typos and Hindi titles look the same |
 | §6(ބ) negation | ❌ flag | ނޫ is "blue" and ބޭ is "Bay" in place names |
+| §7(ޅ) dotted atoll code | ❌ flag | Not audited on real text |
 | Thikijehi below the evidence threshold | ❌ flag | Soft warning |
 | Register and grammar rules | ❌ flag | A suggestion is given, but a person applies it |
 
@@ -515,7 +521,8 @@ cp -r dhivehi-rules/skills/dhivehi-rules .claude/skills/          # one project
 
 | File | What | Entries |
 |---|---|--:|
-| [`rules/dba_thikijehi_rules.json`](rules/dba_thikijehi_rules.json) | DBA 2024 dotted-letter rules | 6 always-reduce, 5 reduce-in-ordinary-words, 3 never-drop, 11 curated homograph entries |
+| [`rules/dba_thikijehi_rules.json`](rules/dba_thikijehi_rules.json) | DBA 2024 dotted-letter rules | 6 always-reduce, 5 reduce-in-ordinary-words, 3 never-drop, 11 curated homograph entries, 17 rule-5 example pairs |
+| [`rules/dba_word_division_rules.json`](rules/dba_word_division_rules.json) | DBA 2024 word-division rules, every section with the book's examples | 36 sections |
 | [`rules/grammar_rules.json`](rules/grammar_rules.json) | Corpus-backed grammar rules | 8 patterns (5 rule ids), plus agreement tables for 79 nouns and 25 human plurals |
 | [`rules/register_rules.json`](rules/register_rules.json) | Word choice for an audience | 14 patterns (12 rule ids), 3 contexts |
 | [`rules/protected_names.json`](rules/protected_names.json) | Personal names whose dotted spelling is kept | 390 |
@@ -535,7 +542,8 @@ cp -r dhivehi-rules/skills/dhivehi-rules .claude/skills/          # one project
 | Source | Used for |
 |---|---|
 | Dhivehi Academy, ތާނައިގައި ހުރި ނުކުތާޖެހި އަކުރުތައް ބޭނުންކުރާނެ ހަމަ, 2024 (ISBN 978-99915-69-61-1) | Dotted letters |
-| Dhivehi Academy, ލަފުޒު ވަކިކޮށް ލިޔުމުގެ ގަވާއިދު, 2024 | Word division |
+| Dhivehi Academy, ލަފުޒު ވަކިކޮށް ލިޔުމުގެ ގަވާއިދު, 2024 (ISBN 978-99915-69-60-4) | Word division |
+| Dhivehi Academy, ދިވެހިބަހުގެ ގަވާއިދު 1-4 (2004 Thaana edition of the 1977 grammar) | Usage notes in the grammar guide |
 | Official Latin romanisation rules, 23 May 1977 | Romanisation |
 | Government Gazette, [iulaan/4791](https://www.gazette.gov.mv/iulaan/4791), 13 August 2013 | Month names |
 | Radheef (ދިވެހިބަހުގެ ރަދީފު), the Dhivehi Academy's dictionary | Lexicon |

@@ -25,7 +25,10 @@ Where the corpus of real human writing (news, speeches, Majlis sittings;
 The 2024 rules minimise thikijehi. Write the plain letter unless the word falls in a
 protected category.
 
-**Always reduce** (rule 5, the substitution table): ޘ→ސ, ޛ→ޒ, ޟ→ޒ, ޡ→ޒ, ޥ→ވ, ޜ→ޒ.
+**Always reduce** (rule 5, the substitution table): ޘ→ސ, ޛ→ޒ, ޟ→ޒ, ޡ→ޒ, ޥ→ވ, ޜ→ޒ. The
+book's own pairs: ހާދިސާ, ބަހުސް, ސާނަވީ, އިޒުނަ, މުއައްޒިނު, އިންޒާރު, ހާޒިރީ, މާޒީ, އުސްތާޒު,
+ނާޒިރު, ވަޒީފާ, މަޒުލޫމު, ވަލީދު, ވަހުމު, ވަޙީދު (a name, so its ޙ stays), ޓެލެވިޒަން, and
+ޑިވިޝަން, where ޜ becomes ޝ rather than ޒ (`rule_5_examples` in the JSON).
 
 **Reduce in ordinary words** (rule 9, Radheef prefers the plain form): ޙ→ހ, ޞ→ސ, ޠ→ތ,
 ޢ→އ, ޤ→ގ. Examples: ގައުމު not ޤައުމު, އުސޫލު not އުޞޫލު, އަސްލު not އަޞްލު,
@@ -46,6 +49,18 @@ protected category.
 - Titles written in Arabic form before names: އަލްފާޟިލް, އަލްފާޟިލާ. The name of Allah is
   written with the ligature ﷲ (މާތްﷲ), never spelled out.
 
+**Don't add dots** (rule 8): ވަސީލަތް ("means", a Radheef word) is never written ވަޞީލަތް; that
+spelling is a different word.
+
+**Dotting stays allowed** (rule 7): plain letters are correct and preferred for a fully
+naturalised word, even where Radheef lists it plain, but a writer who chooses to dot it has
+the right to.
+
+**Sukun on ޢ, ޣ, އ** (rule 11, given as further information): where an Arabic word has a sukun
+on ޢ, ޣ or a hamza, or a foreign word ends in an alif-sukun or thaa-sukun sound, Thaana writes
+ު instead of a sukun, since a Dhivehi sukun there would be read differently: މުއުމިނު,
+މަޣުފިރަތު, މަޢުރިފާ, ނޯތު, ހެލްތު, އެލިޒަބަތު.
+
 Treat thikijehi beyond the book's named examples as soft. The older Radheef predates the
 2024 rules (it lists ޤައުމު dotted), and the Academy's own 2024 books still write some
 words dotted (ޤާނޫނު, ޚާއްޞަ, ޤައުމީ). This is why the checker reports thikijehi as warnings
@@ -53,12 +68,13 @@ and why the fixer reduces a dotted word only on evidence (section 4).
 
 ## 3. Word division (2024)
 
-Rule ids in `dba_rules.check` cite the section of the 2024 book.
+Rule ids in `dba_rules.check` cite the section of the 2024 book. Every section of the book,
+with its examples, is in `rules/dba_word_division_rules.json`; the ones a machine checks are:
 
 | Rule id | Section | Rule | Example |
 |---|---|---|---|
 | `5n_ordinal_split` | §5(ނ) | ވަނަ after a number (digits or words) is joined | 2021ވަނަ, not 2021 ވަނަ |
-| `6sh_particle_joined` | §6(ށ) | these particles always stand apart: ވެސް, ނަމަވެސް, ފަދަ, ޓަކައި, ފިޔަވައި, މެނުވީ, ކަހަލަ | އަހަރު ވެސް, not އަހަރުވެސް |
+| `6sh_particle_joined` | §6(ށ) | these particles always stand apart: ވެސް, ނަމަވެސް, ނަމަ, ފަދަ, ޓަކައި, ފިޔަވައި, މެނުވީ, ކަހަލަ, ނުވަތަ, އެކަމަކު, and އެކު after the comitative -އާ / -އާއި | އަހަރު ވެސް, not އަހަރުވެސް; ވާ ނަމަ; ކަމާ އެކު |
 | `6n_particle_split` | §6(ނ),(ރ) | plural and question particles are joined: ތައް, ތަކެއް, ތަކުގެ, ތަކަށް, ތަކުން, ހެއްޔެވެ, ތޯ | ދޮރުތައް |
 | `6n_case_suffix` (fixer) | §6(ނ) | a case suffix is joined to its noun | ގާނޫނުގެ |
 | `6b_negation_split` | §6(ބ) | negation prefixes ނު, ބަދު are joined | |
@@ -66,6 +82,35 @@ Rule ids in `dba_rules.check` cite the section of the 2024 book.
 | `7h_space_before_stop`, `7h_no_space_after_stop` | §7(ހ) | no space before a full stop; one space after it | ދިޔައީމެވެ. |
 | `7n_padded_bracket` | §7(ނ) | no space inside brackets | |
 | `7b_spaced_slash` | §7(ބ) | no space around a slash between Thaana words | |
+| `7lh_dotted_atoll_code` | §7(ޅ) | a two-letter atoll code has no stop between its letters | ހދ. ހަނިމާދޫ, not ހ.ދ. ހަނިމާދޫ |
+
+The rest of the book is for writers, not the checker, because each rule needs to know the part
+of speech or the meaning:
+
+| Section | Written | Rule | Examples from the book |
+|---|---|---|---|
+| §1(ހ), (ބ), (ވ) | apart | nouns, abstract nouns and verbal nouns stand apart from the word before | ހުނަރުވެރިކަން, އޭނާގެ ލިޔުން |
+| §1(ށ) | joined | a compound noun naming one thing | މަސްހުނި, މޭބިސްކުރަނޑި, ފޭރުގަސް, ކަށިމާ |
+| §1(ނ) | general rules | a name of several words is divided like a sentence | ދިވެހިރާއްޖޭގެ ތަޢުލީމު ކުރިއަރުވާ މަރުކަޒު |
+| §1(ރ) | as pronounced | an Arabic name is never split inside an Arabic word | ކުއްލިއްޔަތުއްދިރާސާތިލްއިސްލާމިއްޔާ, ޢަބްދުއްރަޙްމާނު |
+| §1(ޅ) | apart | demonstratives މި, އެ, ތިޔަ, before and after; but އެބައިމީހުން is one word | މި ފޮތް, އެ ތަކެތި, މި ފަދަ |
+| §1(އ) | joined | echo words | ތަނެއްދޮރެއް, ލަކުޑިފަކުޑި, އަޑެއްބަޑެއް |
+| §2(ހ) | apart | a verb in any tense | |
+| §2(ށ) | joined | verb-forming ވުން, ލުން, ކުރުން, ވެރުން, in every form, also with ނު or އެއް + ނު inside | ވުޟޫކުރުން, ވޯޓުލި, ފެންނުވެރުން, ނަމާދެއްނުކުރެއެވެ |
+| §3(ހ) | apart | adjectives | |
+| §3(ނ) | joined | a word with its negative or its opposite | ވާނުވާ, އުޅޭނޫޅޭ, ފިނިހޫނު, ދޮންކަޅު |
+| §4 | joined | adverb endings މުން, ގެން, ފައި, ކޮށް | ރީތިކޮށް, ސަމާލުވެގެން |
+| §5(ހ), (ށ) | apart | a number and its noun; each number word | ފަސް ސަތޭކަ ރުފިޔާ, ނަވާރަ ހާސް ހަތް ސަތޭކަ |
+| §6(ހ) | joined | attaching particles އަށް, އިން, އާ, އާއި, އެއް, އެވެ, އަކީ, އަކު, އީ | ގެއަށް, ކުޑަފަރީއަކީ |
+| §6(ށ) | apart | also އަދި, ދެން, އިރު, ހެން, ނޫން, ނޫނީ, ފަހެ, ދެންފަހެ, ދަންނައެ, މާތުރަ; but އެހެންނަމަވެސް and އަދިވެސް are one word | ދިޔަ އިރު, ދޫނި ހެން |
+| §6(ނ) | joined | plurals with ތައް, މެން, ފަހަރު | ދޯނިފަހަރު, މަންމަމެން |
+| §6(ރ) | joined | question particles ހޭ, ހެއްޔޭ, ތަ, ތޯ | ކިހިނެއްތަ |
+| §6(ބ) | joined | negation prefixes ނަ, ނު, ނޮ, ނޯ, ނާ, ނޭ, ނީ, ބަދު, ބޭ, ލާ, އަ, ޣައިރު | ނޯންނާނެ, ބޭއިންސާފު, ލާއިންސާނީ |
+| §6(ޅ), (ކ), (އ), (ވ) | joined | ގެ, ކޮޅު, ފޮދު, ފުޅު, ގަނޑު | ނީނާގެ, ސައިފޮދު, ދަރިފުޅު, ވިލާގަނޑު |
+| §6(މ) | apart | ދޯ, އުތަ, ތާ, އިނގޭ | ބުނި ދޯ؟ |
+| §6(ފ) | joined | ކަން, and any attaching particle after it | ދިޔަކަން, މިނިވަންކަމެއް |
+| §7(ށ), (ރ) | no space | inside quotation marks; between a bracket and a quotation mark | ''އާނއެކެވެ.'' |
+| §7(ޅ) | | an attaching particle joins an abbreviation, a non-attaching one stands apart | އދ.ގެ, އދ. ވެސް |
 
 Ambiguous surface forms are deliberately left alone: ގެ is both the genitive (joined)
 and "house" (a word), ކަން both the "-ness" suffix and "matter", އެއް both the indefinite
@@ -82,7 +127,7 @@ random samples from the corpus before being allowed to correct text automaticall
 
 | Rule | Audit |
 |---|---|
-| §6(ށ) non-attaching particle glued | 30/30, then 40/40 |
+| §6(ށ) non-attaching particle glued | 30/30, then 40/40; ނަމަ 40/40 and comitative އެކު 40/40 on random corpus forms |
 | §5(ނ) split ordinal | 30/30, then 40/40 |
 | §6(ނ) particle split (with މެން excluded, since it is also English "men") | about 29/30, then 40/40 |
 | §6(ނ) case suffix apart, only when the joined form occurs at least 20 times in the corpus and the word before is not a determiner or adjective | |
@@ -100,6 +145,7 @@ by an inflection-aware stem, so ޢިމްރާނަކީ is protected as ޢިމްރ�
 - §1(ކ) reduplication: about 19/30 correct in audit (typos and Hindi titles look the same).
 - §6(ބ) negation: about 6/30 before it was narrowed to ނު and ބަދު (ނޫ is "blue", ބޭ is "Bay"
   in place names, ނާ/ނޭ occur in Hindi titles). Still not auto-fixed.
+- §7(ޅ) a dotted atoll code (ހ.ދ.): not audited on real text.
 - Thikijehi warnings outside the evidence threshold.
 - Register and grammar rules (`rules/register_rules.json`, `rules/grammar_rules.json`): these
   give a suggested form, but a person applies it.
