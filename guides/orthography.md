@@ -105,7 +105,7 @@ of speech or the meaning:
 | §3(ހ) | apart | adjectives | |
 | §3(ނ) | joined | a word with its negative or its opposite | ވާނުވާ, އުޅޭނޫޅޭ, ފިނިހޫނު, ދޮންކަޅު |
 | §4 | joined | adverb endings މުން, ގެން, ފައި, ކޮށް | ރީތިކޮށް, ސަމާލުވެގެން |
-| §5(ހ), (ށ) | apart | a number and its noun; each number word (އެއް ހާސް, ދެ ހާސް; Radheef lists ފަސްސަތޭކަ joined, the 2024 rule writes it apart; single-word numbers such as ދުވިސައްތަ, ހާހާ, ފަސްދޮޅަސް stay whole) | ފަސް ސަތޭކަ ރުފިޔާ, ނަވާރަ ހާސް ހަތް ސަތޭކަ |
+| §5(ހ), (ށ) | apart | a number and its noun; each number word (އެއް ހާސް, ދެ ހާސް; Radheef lists ފަސްސަތޭކަ joined, the 2024 rule writes it apart; single-word numbers such as ދުއިސައްތަ, ހާހާ, ފަސްދޮޅަސް stay whole) | ފަސް ސަތޭކަ ރުފިޔާ, ނަވާރަ ހާސް ހަތް ސަތޭކަ |
 | §6(ހ) | joined | attaching particles އަށް, އިން, އާ, އާއި, އެއް, އެވެ, އަކީ, އަކު, އީ | ގެއަށް, ކުޑަފަރީއަކީ |
 | §6(ށ) | apart | also އަދި, ދެން, އިރު, ހެން, ނޫން, ނޫނީ, ފަހެ, ދެންފަހެ, ދަންނައެ, މާތުރަ; but އެހެންނަމަވެސް and އަދިވެސް are one word | ދިޔަ އިރު, ދޫނި ހެން |
 | §6(ނ) | joined | plurals with ތައް, މެން, ފަހަރު | ދޯނިފަހަރު, މަންމަމެން |
@@ -134,7 +134,7 @@ random samples from the corpus before being allowed to correct text automaticall
 |---|---|
 | §6(ށ) non-attaching particle glued | 30/30, then 40/40; ނަމަ 40/40 and comitative އެކު 40/40 on random corpus forms |
 | §5(ނ) split ordinal | 30/30, then 40/40 |
-| §5(ށ) number words written as one: only a count word glued to ސަތޭކަ, ހާސް, ލައްކަ, މިލިއަން or ބިލިއަން (ދެހާސް → ދެ ހާސް, ދެހާސްވަނަ → ދެ ހާސްވަނަ); single-word numbers (ދުވިސައްތަ, ހާހާ, ފަސްދޮޅަސް) are left whole | 75/75: every corpus form it matches (count >= 5) is a number compound |
+| §5(ށ) number words written as one: only a count word glued to ސަތޭކަ, ހާސް, ލައްކަ, މިލިއަން or ބިލިއަން (ދެހާސް → ދެ ހާސް, ދެހާސްވަނަ → ދެ ހާސްވަނަ); single-word numbers (ދުއިސައްތަ, ހާހާ, ފަސްދޮޅަސް) are left whole | 75/75: every corpus form it matches (count >= 5) is a number compound |
 | §6(ނ) particle split (with މެން excluded, since it is also English "men") | about 29/30, then 40/40 |
 | §6(ނ) case suffix apart, only when the joined form occurs at least 20 times in the corpus and the word before is not a determiner or adjective | |
 | §7 stop and bracket spacing, Thaana only | 25/25 |

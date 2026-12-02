@@ -22,7 +22,7 @@
 | `rules/register_rules.json` | corpus-mined register rules for audience-facing speech |
 | `rules/protected_names.json` | personal names found by position (after a title, on a speaker line) in the corpus |
 | `rules/calendar.json` | month names from Gazette iulaan/4791; weekday names and date formats as used in official letters; non-standard month variants seen in use; corpus and Radheef evidence added from `lexicon/` |
-| `rules/numbers.json` | Dhivehi number words as spelled out for TTS; forms checked against corpus counts; written apart per DBA word division 2024 §5(ށ) |
+| `rules/numbers.json` | Dhivehi number words as spelled out for TTS; forms checked against corpus counts and the Radheef headwords (200 = ދުއިސައްތަ); written apart per DBA word division 2024 §5(ށ) |
 | `rules/dharaja.json` | the table of verbs by level of respect in the DBA grammar, book 4, chapter V (pp. 186-187), re-read cell by cell with OCR; every form confirmed in Radheef or the corpus, unconfirmed cells left empty |
 | `rules/pronunciation.json` | TTS reading rules: atoll codes, fixed substitutions, spoken-register endings and a respelling list |
 | `lexicon/*` | Radheef extraction and corpus vocabulary counts; see `lexicon/PROVENANCE.md` |
