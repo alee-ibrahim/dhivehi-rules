@@ -1,5 +1,5 @@
 {
-  "_source": "Dhivehi number words as spelled out for TTS. Every form was checked against the news corpus vocabulary (lexicon/corpus_vocab.tsv) rather than taken from memory.",
+  "_source": "Dhivehi number words as spelled out for TTS. Every form was checked against the news corpus vocabulary (lexicon/corpus_vocab.tsv) rather than taken from memory, and against the Radheef headwords (lexicon/radheef.jsonl), whose number entries give each value in digits (ހަތާވީސް: 'ދެދިހަހަތެއް (27)').",
   "_usage": "Two forms of each number. 'standalone' ends a phrase or follows tens (ތިރީސް އެކެއް, ސާޅީސް ފަހެއް). 'pre_noun' (attributive) comes before a noun, ވަނަ or ހާސް (ފަސް ވަނަ, ތިން ސަތޭކަ). Numbers 11-29 have a single form. Per DBA word division 2024 §5(ށ), every number word is written apart (ފަސް ސަތޭކަ, އެއް ހާސް, ދެ ހާސް); per §5(ނ), ވަނަ after a number is written joined in text (2021ވަނަ, ދެ ހާސްވަނަ); the TTS spoken form separates the words.",
   "stand_alone_after": {
     "_note": "When spelling out numbers, a number followed by one of these takes the standalone form; any other Thaana word after it takes the pre-noun form.",
@@ -85,14 +85,29 @@
       "corpus": {
         "އައްޑިހަ": 1797,
         "އަށްޑިހަ": 900
-      }
+      },
+      "radheef": "both are headwords: އައްޑިހަ ('އާހި. 80') and އަށްޑިހަ ('އަށްދިހަ. އާހި. (80)')"
     }
   },
   "hundreds": {
     "word": "ސަތޭކަ",
     "100": "ސަތޭކަ",
-    "200": "ދުވިސައްތަ",
-    "_rule": "1 and 2 hundred are single words (ސަތޭކަ, ދުވިސައްތަ); 3-9 hundred = pre-noun unit + ސަތޭކަ (ތިން ސަތޭކަ)."
+    "200": "ދުއިސައްތަ",
+    "_rule": "1 and 2 hundred are single words (ސަތޭކަ, ދުއިސައްތަ); 3-9 hundred = pre-noun unit + ސަތޭކަ (ތިން ސަތޭކަ)."
+  },
+  "hundreds_evidence": {
+    "200": {
+      "chosen": "ދުއިސައްތަ",
+      "alternatives": [
+        "ދުވިސައްތަ",
+        "ދެ ސަތޭކަ"
+      ],
+      "radheef": "ދުއިސައްތަ is the headword, glossed 'ސަތޭކައިގެ ދެގުނަ. ދެ ސަތޭކަ.'; ދުވިސައްތަ is not in Radheef",
+      "corpus": {
+        "ދުވިސައްތަ": 1446,
+        "ދުއިސައްތަ": 996
+      }
+    }
   },
   "thousands": {
     "word": "ހާސް",
@@ -641,5 +656,10 @@
       "standalone": "ނުވަދިހަ ނުވައެއް",
       "pre_noun": "ނުވަދިހަ ނުވަ"
     }
-  ]
+  ],
+  "pitfalls": {
+    "_note": "Number words a language model gets wrong. Checked against Radheef.",
+    "27": "27 is ހަތާވީސް (Radheef: 'ދެދިހަހަތެއް (27)'). The ސަތ- stem for seven belongs only to ސަތާރަ (17) and the old forms of 37-97 (ސަތުތިރީސް, ސަތާޅީސް, ސަތާހި, ސަތާނަވައި), so ސަތާވީސް is not a word; nor is 27 ސައްބީސް (26) or ވިހިހަތް.",
+    "2027": "ދެ ހާސް ހަތާވީސް; as an ordinal, ދެ ހާސް ހަތާވީސްވަނަ."
+  }
 }
