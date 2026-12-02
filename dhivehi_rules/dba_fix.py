@@ -171,6 +171,9 @@ def _split_particle(tok: str) -> str:
     return tok
 
 
+HOUSE_NUMBERS = (("އައްޑިހަ", "އަށްޑިހަ"), ("ދުވިސައްތަ", "ދުއިސައްތަ"))
+
+
 def fix(text: str) -> tuple[str, list[tuple[str, str, str]]]:
     """(corrected text, [(rule, before, after), ...])."""
     changes: list[tuple[str, str, str]] = []
@@ -200,6 +203,17 @@ def fix(text: str) -> tuple[str, list[tuple[str, str, str]]]:
         changes.append(("5sh_number_joined", m.group(0), new))
         return new
     text = _TOKEN.sub(number, text)
+
+    # House number spellings (not DBA): 80 is އަށްޑިހަ (Radheef lists both), 200 is ދުއިސައްތަ.
+    def house_number(m):
+        tok = m.group(0)
+        for old, new in HOUSE_NUMBERS:
+            if tok.startswith(old):
+                fixed = new + tok[len(old):]
+                changes.append(("house_number", tok, fixed))
+                return fixed
+        return tok
+    text = _TOKEN.sub(house_number, text)
 
     def ordinal(m):
         changes.append(("5n_ordinal", m.group(0), m.group(1) + m.group(2)))
