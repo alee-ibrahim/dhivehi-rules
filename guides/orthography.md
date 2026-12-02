@@ -105,7 +105,7 @@ of speech or the meaning:
 | §3(ހ) | apart | adjectives | |
 | §3(ނ) | joined | a word with its negative or its opposite | ވާނުވާ, އުޅޭނޫޅޭ, ފިނިހޫނު, ދޮންކަޅު |
 | §4 | joined | adverb endings މުން, ގެން, ފައި, ކޮށް | ރީތިކޮށް, ސަމާލުވެގެން |
-| §5(ހ), (ށ) | apart | a number and its noun; each number word (އެއް ހާސް, ދެ ހާސް; Radheef lists ފަސްސަތޭކަ joined, the 2024 rule writes it apart; single-word numbers such as ދުއިސައްތަ, ހާހާ, ފަސްދޮޅަސް stay whole) | ފަސް ސަތޭކަ ރުފިޔާ, ނަވާރަ ހާސް ހަތް ސަތޭކަ |
+| §5(ހ), (ށ) | apart | a number and its noun; each number word (އެއް ހާސް, ދެ ހާސް; Radheef lists ފަސްސަތޭކަ joined, the 2024 rule writes it apart; 80 is އަށްޑިހަ, not އައްޑިހަ (house choice: Radheef lists both; the checker rewrites އައްޑިހަ and ދުވިސައްތަ to އަށްޑިހަ and ދުއިސައްތަ); single-word numbers such as ދުއިސައްތަ, ހާހާ, ފަސްދޮޅަސް stay whole) | ފަސް ސަތޭކަ ރުފިޔާ, ނަވާރަ ހާސް ހަތް ސަތޭކަ |
 | §6(ހ) | joined | attaching particles އަށް, އިން, އާ, އާއި, އެއް, އެވެ, އަކީ, އަކު, އީ | ގެއަށް, ކުޑަފަރީއަކީ |
 | §6(ށ) | apart | also އަދި, ދެން, އިރު, ހެން, ނޫން, ނޫނީ, ފަހެ, ދެންފަހެ, ދަންނައެ, މާތުރަ; but އެހެންނަމަވެސް and އަދިވެސް are one word | ދިޔަ އިރު, ދޫނި ހެން |
 | §6(ނ) | joined | plurals with ތައް, މެން, ފަހަރު | ދޯނިފަހަރު, މަންމަމެން |

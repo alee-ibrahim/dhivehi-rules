@@ -67,7 +67,7 @@
     "50": "ފަންސާސް",
     "60": "ފަސްދޮޅަސް",
     "70": "ހަތްދިހަ",
-    "80": "އައްޑިހަ",
+    "80": "އަށްޑިހަ",
     "90": "ނުވަދިހަ"
   },
   "tens_evidence": {
@@ -80,13 +80,14 @@
       }
     },
     "80": {
-      "chosen": "އައްޑިހަ",
-      "alternative": "އަށްޑިހަ",
+      "chosen": "އަށްޑިހަ",
+      "alternative": "އައްޑިހަ",
       "corpus": {
         "އައްޑިހަ": 1797,
         "އަށްޑިހަ": 900
       },
-      "radheef": "both are headwords: އައްޑިހަ ('އާހި. 80') and އަށްޑިހަ ('އަށްދިހަ. އާހި. (80)')"
+      "radheef": "both are headwords: އައްޑިހަ ('އާހި. 80') and އަށްޑިހަ ('އަށްދިހަ. އާހި. (80)')",
+      "note": "House choice, not a Radheef ruling: Radheef lists both, a native speaker picked އަށްޑިހަ (it is އަށް + ދިހަ). އައްޑިހަ is more frequent in the news corpus but is not the form to write."
     }
   },
   "hundreds": {
@@ -558,53 +559,53 @@
     },
     {
       "n": 80,
-      "standalone": "އައްޑިހަ",
-      "pre_noun": "އައްޑިހަ"
+      "standalone": "އަށްޑިހަ",
+      "pre_noun": "އަށްޑިހަ"
     },
     {
       "n": 81,
-      "standalone": "އައްޑިހަ އެކެއް",
-      "pre_noun": "އައްޑިހަ އެއް"
+      "standalone": "އަށްޑިހަ އެކެއް",
+      "pre_noun": "އަށްޑިހަ އެއް"
     },
     {
       "n": 82,
-      "standalone": "އައްޑިހަ ދޭއް",
-      "pre_noun": "އައްޑިހަ ދެ"
+      "standalone": "އަށްޑިހަ ދޭއް",
+      "pre_noun": "އަށްޑިހަ ދެ"
     },
     {
       "n": 83,
-      "standalone": "އައްޑިހަ ތިނެއް",
-      "pre_noun": "އައްޑިހަ ތިން"
+      "standalone": "އަށްޑިހަ ތިނެއް",
+      "pre_noun": "އަށްޑިހަ ތިން"
     },
     {
       "n": 84,
-      "standalone": "އައްޑިހަ ހަތަރެއް",
-      "pre_noun": "އައްޑިހަ ހަތަރު"
+      "standalone": "އަށްޑިހަ ހަތަރެއް",
+      "pre_noun": "އަށްޑިހަ ހަތަރު"
     },
     {
       "n": 85,
-      "standalone": "އައްޑިހަ ފަހެއް",
-      "pre_noun": "އައްޑިހަ ފަސް"
+      "standalone": "އަށްޑިހަ ފަހެއް",
+      "pre_noun": "އަށްޑިހަ ފަސް"
     },
     {
       "n": 86,
-      "standalone": "އައްޑިހަ ހައެއް",
-      "pre_noun": "އައްޑިހަ ހަ"
+      "standalone": "އަށްޑިހަ ހައެއް",
+      "pre_noun": "އަށްޑިހަ ހަ"
     },
     {
       "n": 87,
-      "standalone": "އައްޑިހަ ހަތެއް",
-      "pre_noun": "އައްޑިހަ ހަތް"
+      "standalone": "އަށްޑިހަ ހަތެއް",
+      "pre_noun": "އަށްޑިހަ ހަތް"
     },
     {
       "n": 88,
-      "standalone": "އައްޑިހަ އަށެއް",
-      "pre_noun": "އައްޑިހަ އަށް"
+      "standalone": "އަށްޑިހަ އަށެއް",
+      "pre_noun": "އަށްޑިހަ އަށް"
     },
     {
       "n": 89,
-      "standalone": "އައްޑިހަ ނުވައެއް",
-      "pre_noun": "އައްޑިހަ ނުވަ"
+      "standalone": "އަށްޑިހަ ނުވައެއް",
+      "pre_noun": "އަށްޑިހަ ނުވަ"
     },
     {
       "n": 90,
