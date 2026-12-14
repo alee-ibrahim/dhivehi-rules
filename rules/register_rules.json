@@ -40,7 +40,7 @@
       "pattern": "(?<![ހ-޿])އަހަރެން(?!މެން)([ހ-޿]*)",
       "replace": "އަޅުގަނޑު\\1",
       "why": "އަހަރެން is the private, written-narrative 'I' (fiction, diaries, translated foreign quotes). A speaker in public says އަޅުގަނޑު.",
-      "evidence": "Speeches: އަޅުގަނޑު 16,614 to އަހަރެން 13. Majlis sittings: 586,790 to 148. In news, އަހަރެން appears in short stories and in translations of foreign people's quotes; Maldivian officials are quoted with އަޅުގަނޑު."
+      "evidence": "Speeches: އަޅުގަނޑު 16,614 to އަހަރެން 13. Parliament sittings: 586,790 to 148. In news, އަހަރެން appears in short stories and in translations of foreign people's quotes; Maldivian officials are quoted with އަޅުގަނޑު."
     },
     {
       "id": "reg_first_person_aharen",
@@ -76,7 +76,7 @@
       "pattern": "(?<![ހ-޿])ތިމަންނަ[ހ-޿]*",
       "replace": "އަޅުގަނޑު",
       "why": "ތިމަންނަ is the 'I' of official letters, legal statements and oaths. Too stiff for a presenter.",
-      "evidence": "Majlis records 8,782 (formal statements); speeches 171; promotional news items 177."
+      "evidence": "Parliament records 8,782 (formal statements); speeches 171; promotional news items 177."
     },
     {
       "id": "reg_plain_imperative",

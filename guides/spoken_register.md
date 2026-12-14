@@ -19,7 +19,7 @@ Counts come from a corpus of real Dhivehi writing and speech. They are not from 
 | Source | Docs | Register |
 |---|---|---|
 | Public speeches | 469 | Spoken Dhivehi addressed to an audience, the closest match to a presenter |
-| Majlis sittings | 92,958 | Formal spoken (transcribed) |
+| Parliament sittings | 92,958 | Formal spoken (transcribed) |
 | News, 8 sites (sun, mihaaru, avas, psmnews, raajje, vaguthu, dhauru, khabaru) | 609k | Written. Includes quotes, fiction, opinion and religious columns, and about 25k promotional items (telco, bank and shop promotions written as news) |
 | Phrase counts, all 26 news sites | about 1.0M | Used for ad phrasing: CTA, price, delivery |
 
@@ -29,7 +29,7 @@ reproducible with a plain regex scan of the sources above.
 
 ## 1. Addressing the audience ("you")
 
-| Form | Speeches | Majlis | News | In promotional items | Verdict for ad/presenter |
+| Form | Speeches | Parliament | News | In promotional items | Verdict for ad/presenter |
 |---|---:|---:|---:|---:|---|
 | **ތިޔަބޭފުޅުން** (joined) | **2,595** | 566 | 1,572 | 70 | **Use this.** It is the standard polite plural "you" |
 | ތިޔަ ބޭފުޅުން (spaced) | 11 | 937 | 1,258 | 58 | Same word. Speeches write it joined, so prefer joined |
@@ -51,7 +51,7 @@ scripture (Arabic text, ﷲ, ކަލާނގެ, ރަސޫލު, ހަދީސް, އާޔ�
 
 ## 2. Referring to yourself ("I" and "we")
 
-| Form | Speeches | Majlis | Verdict |
+| Form | Speeches | Parliament | Verdict |
 |---|---:|---:|---|
 | **އަޅުގަނޑު** (and އަޅުގަނޑަށް, އަޅުގަނޑުގެ…) | **16,614** | 586,790 | **Use.** The public, polite "I" |
 | އަހަރެން / އަހަންނަށް | 13 | 148 | **Don't** in public speech |
@@ -97,7 +97,7 @@ checker only warns on it.
 
 ## 5. Greeting and sign-off
 
-- Opening: "އައްސަލާމް ޢަލައިކުމް" (news 261, plus 1,941 written joined in Majlis records), then
+- Opening: "އައްސަލާމް ޢަލައިކުމް" (news 261, plus 1,941 written joined in parliament records), then
   "ހުރިހާ ބޭފުޅުންނަށް ވެސް މަރުހަބާ". The checker gives a soft `~thikijehi` note on ޢަލައިކުމް.
   This is a religious formula, and most of the corpus keeps the ޢ.
 - Closing, from real TV sign-offs: "**ބެއްލެވީތީ ޝުކުރިއްޔާ**". The reason comes first, then the thanks.

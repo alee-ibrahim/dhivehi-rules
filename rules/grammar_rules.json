@@ -1,5 +1,5 @@
 {
- "_about": "Grammar rules for Dhivehi, built from corpus counts. These target the errors an LLM makes most often when writing Dhivehi. They are checked by dhivehi_rules/dba_rules.py (grammar_check) whenever a context is given, or with --grammar, and they always run in dhivehi_rules/script_gate.py. Without a context or --grammar they do not run, so the default spelling and word-division output is unchanged. Each rule has corpus evidence: news (26 crawled news sites), 469 public speeches and 93k Majlis sittings. See guides/grammar.md. severity 'error' means do not ship. 'warn' is reported with a leading ~; judge it in context. 'replace' is an re.Match.expand() template for the suggested form.",
+ "_about": "Grammar rules for Dhivehi, built from corpus counts. These target the errors an LLM makes most often when writing Dhivehi. They are checked by dhivehi_rules/dba_rules.py (grammar_check) whenever a context is given, or with --grammar, and they always run in dhivehi_rules/script_gate.py. Without a context or --grammar they do not run, so the default spelling and word-division output is unchanged. Each rule has corpus evidence: news (26 crawled news sites), 469 public speeches and 93k parliament sittings. See guides/grammar.md. severity 'error' means do not ship. 'warn' is reported with a leading ~; judge it in context. 'replace' is an re.Match.expand() template for the suggested form.",
  "existential": {
   "_about": "Agreement between a noun and the existential/locative verb: ހުރި (standing things, physical objects, most plurals), އޮތް (abstract and lying things: ފުރުސަތު, ސުވާލު, ހައްލު...), ތިބި (animate plurals: people, a group). The verb is checked against the noun right before it (predicate: 'ސުވާލެއް ހުރި') and, for a bare participle, the noun right after it (relative: 'ހުރި ސުވާލެއް'). Number matters: ސުވާލެއް takes އޮތް but ސުވާލުތައް takes ހުރި. 'nouns' maps a key to raw corpus counts per number (sgi = indefinite singular -އެއް; sg = bare; pl = -ތައް/-ތަކެއް/-ތަކެތި, or a human plural in -ން) and position. A use is flagged when the corpus prefers one verb for that slice with share >= min_share over at least min_n uses, and the verb used has share <= max_used_share. It is an error when the preferred share is >= error_share and n >= error_n; otherwise it is a warning. The key is the noun with the number suffix and a final ު/ް removed, as in the miner.",
   "thresholds": {
@@ -2474,7 +2474,7 @@
    "pattern": "(?<![ހ-޿])([ހ-޿]*)ކުރައްވާނަން(?![ހ-޿])",
    "replace": "\\1ކުރާނަން",
    "why": "-ނަން is first person ('I/we will'). Honorific verbs (ކުރައްވާ, ދެއްވާ, ބައްލަވާ...) are for the person addressed or spoken about, never for yourself. 'އަޅުގަނޑުމެން ޑެލިވަރީ ކޮށްދެއްވާނަން' is wrong. The speaker humbles their own verb: ކުރާނަން, ކޮށްދޭނަން, ދަންނަވާނަން.",
-   "evidence": "News+speeches+Majlis: ...ކުރައްވާނަން 43 against ...ކުރާނަން 57,238 (0.08%). Sampled hits are quoted speech in headlines."
+   "evidence": "News+speeches+parliament: ...ކުރައްވާނަން 43 against ...ކުރާނަން 57,238 (0.08%). Sampled hits are quoted speech in headlines."
   },
   {
    "id": "gr_honorific_first_person",

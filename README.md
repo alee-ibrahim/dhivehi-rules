@@ -559,7 +559,7 @@ cp -r dhivehi-rules/skills/dhivehi-rules .claude/skills/          # one project
 | Official Latin romanisation rules, 23 May 1977 | Romanisation |
 | Government Gazette, [iulaan/4791](https://www.gazette.gov.mv/iulaan/4791), 13 August 2013 | Month names |
 | Radheef (ދިވެހިބަހުގެ ރަދީފު), the Dhivehi Academy's dictionary | Lexicon |
-| Corpus counts from Dhivehi news sites, public speeches and People's Majlis sittings | Grammar, register and the evidence counts |
+| Corpus counts from Dhivehi news sites, public speeches and parliament sittings | Grammar, register and the evidence counts |
 
 Full provenance for every file is in [SOURCES.md](SOURCES.md) and
 [lexicon/PROVENANCE.md](lexicon/PROVENANCE.md).

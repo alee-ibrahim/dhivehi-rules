@@ -10,7 +10,7 @@
 | DBA grammar, 1977 / 2004 | ދިވެހިބަހުގެ ގަވާއިދު 1، 2، 3، 4: the Thaana edition (ދިވެހިބަހާއި ތާރީޚަށް ޚިދުމަތްކުރާ ޤައުމީ މަރުކަޒު, July 2004) of the grammar the President's Office published in Latin script on 12 July 1977, https://dba.gov.mv/18486 (a scanned book, read with OCR) | `guides/grammar.md` §6, `rules/dharaja.json` |
 | Gazette iulaan/4791, 2013 | Dhivehi Academy announcement of the correct forms of the Hijri and Gregorian month names, Government Gazette, 13 August 2013, https://www.gazette.gov.mv/iulaan/4791 | `rules/calendar.json` |
 | Radheef | ދިވެހިބަހުގެ ރަދީފު, the Dhivehi Academy's dictionary, extracted from the DBA Radheef app (v2.1.6); 38,778 entries, 38,719 unique headwords. Details in `lexicon/PROVENANCE.md` | `lexicon/radheef.jsonl`, `lexicon/radheef_headwords.txt`, `lexicon/radheef_labels.json`, `lexicon/wordclass_labels.json` |
-| Corpus counts | Word-form counts (count >= 5, about 506k forms) from crawled Dhivehi news sites, public speeches and People's Majlis sitting records | `lexicon/corpus_vocab.tsv`; the evidence counts in `rules/grammar_rules.json`, `rules/register_rules.json`, `rules/numbers.json`, `rules/calendar.json`, `guides/grammar.md`, `guides/spoken_register.md` |
+| Corpus counts | Word-form counts (count >= 5, about 506k forms) from crawled Dhivehi news sites, public speeches and parliament sitting records | `lexicon/corpus_vocab.tsv`; the evidence counts in `rules/grammar_rules.json`, `rules/register_rules.json`, `rules/numbers.json`, `rules/calendar.json`, `guides/grammar.md`, `guides/spoken_register.md` |
 
 ## Per file
 
@@ -18,7 +18,7 @@
 |---|---|
 | `rules/dba_thikijehi_rules.json` | extracted from the DBA 2024 thikijehi book; homograph list curated from Radheef pairs whose definitions differ |
 | `rules/dba_word_division_rules.json` | every section of the DBA 2024 word-division book, with the book's own examples |
-| `rules/grammar_rules.json` | corpus-mined grammar rules (news, speeches, Majlis sittings), 2026-10-15 |
+| `rules/grammar_rules.json` | corpus-mined grammar rules (news, speeches, parliament sittings), 2026-10-15 |
 | `rules/register_rules.json` | corpus-mined register rules for audience-facing speech |
 | `rules/protected_names.json` | personal names found by position (after a title, on a speaker line) in the corpus |
 | `rules/calendar.json` | month names from Gazette iulaan/4791; weekday names and date formats as used in official letters; non-standard month variants seen in use; corpus and Radheef evidence added from `lexicon/` |

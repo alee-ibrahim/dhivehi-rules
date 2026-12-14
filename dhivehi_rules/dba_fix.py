@@ -27,7 +27,7 @@ dotted:
   * never: ޚ ޣ ޝ (rule 3, not in the fold at all), homographs, Hijri months,
     titles, Allah's names, anything containing ﷲ, personal names
     (rules/protected_names.json, found by where they appear -- after a title,
-    in a Majlis speaker line), and any dotted word sitting next to a title or a
+    in a parliament speaker line), and any dotted word sitting next to a title or a
     name, which covers the second name of a chain the list missed.
 
     python -m dhivehi_rules.dba_fix "ޢިއްޒަތްތެރި ރައީސް މުޙައްމަދު މުޢިއްޒު 2021 ވަނަ އަހަރުވެސް"

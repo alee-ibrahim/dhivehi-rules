@@ -17,7 +17,7 @@ With `--context presenter` it was identical once the new `gr_*` lines were remov
 ## Evidence base
 
 The same corpus as `spoken_register.md`: 26 news sites (about 4 GB of text), 469 public
-speeches and 92,958 Majlis sittings. The mining scripts (noun/verb pair extraction, table
+speeches and 92,958 parliament sittings. The mining scripts (noun/verb pair extraction, table
 building and a KWIC concordancer) were one-off tools and are not part of this repository. Everything was mined on 2026-10-15.
 
 ## 1. Existential verb agreement (`gr_exist_agreement`)
@@ -56,7 +56,7 @@ swaps the verb and keeps the ending (ހުރިނަމަ becomes އޮތްނަމަ, 
 - Human plurals are only flagged with ހުރި. 'ރައްޔިތުން އޮތީ ނޫނެކޭ ބުނެފަ' is the stative focus construction.
 - Infinitives and verbal nouns in -ން (ހުންނަން, ތިއްބަވަން) are not checked, because they are mostly purposive.
 
-After these guards the rule fires 9 times in 1.36M words of native news, speech and Majlis text
+After these guards the rule fires 9 times in 1.36M words of native news, speech and parliament text
 (0.007 per 1,000 words). Most of those are variation that the corpus itself calls rare.
 
 ### The table (ހުރި / އޮތް / ތިބި counts)

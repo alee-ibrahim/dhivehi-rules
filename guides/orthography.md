@@ -17,7 +17,7 @@ The standard is the Dhivehi Academy's (ދިވެހިބަހުގެ އެކެޑަމީ
 | Month names | Gazette announcement, 13 August 2013 | `rules/calendar.json` |
 | Vocabulary | Radheef, the Academy's dictionary | `lexicon/radheef*.{jsonl,txt}` |
 
-Where the corpus of real human writing (news, speeches, Majlis sittings;
+Where the corpus of real human writing (news, speeches, parliament sittings;
 `lexicon/corpus_vocab.tsv`) disagrees with a mechanical check, see section 6.
 
 ## 2. Dotted letters: the default is plain
